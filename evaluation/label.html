@@ -1,0 +1,84 @@
+<!doctype html><meta charset="utf-8"><title>Labeling</title>
+<style>
+body{font:14px system-ui;margin:0;background:#f5f5f4;color:#1c1917}
+header{position:sticky;top:0;z-index:1;background:#fff;padding:12px 16px;border-bottom:1px solid #ddd}
+header .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+select{font-size:14px;padding:5px;max-width:100%}
+h2{margin:10px 0 2px;font-size:18px}
+.hint{color:#57534e;font-size:12.5px}
+main{padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:12px}
+.bar{display:flex;gap:6px;align-items:center;margin:-2px 0 10px;padding-bottom:10px;border-bottom:1px solid #eee}
+.bar button{font:inherit;padding:4px 12px;border:1px solid #d6d3d1;border-radius:6px;background:#fff;cursor:pointer}
+.bar button.on[data-v=match]{background:#16a34a;color:#fff;border-color:#16a34a}
+.bar button.on[data-v=partial]{background:#d97706;color:#fff;border-color:#d97706}
+.bar button.on[data-v=no]{background:#57534e;color:#fff;border-color:#57534e}
+.bar input{flex:1;font:inherit;padding:4px 8px;border:1px solid #d6d3d1;border-radius:6px}
+.done{opacity:.75}
+</style>
+<header>
+  <div class="row">
+    <select id="q"></select>
+    <span id="progress" class="hint"></span>
+  </div>
+  <h2 id="query"></h2>
+  <div class="hint">match = clearly yes · partial = debatable · no = clearly not. Judge only from the profile.
+    Notes are optional: write a few words for hard cases.</div>
+</header>
+<main id="list"></main>
+<script src="/card.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let DATA;
+
+function labelOf(qid, cid) { return (DATA.labels[qid] || {})[cid] || {}; }
+function countDone(qid) { return DATA.pool[qid].filter(cid => labelOf(qid, cid).label).length; }
+
+function fillSelect() {
+  const keep = $('q').value;
+  $('q').replaceChildren(...DATA.queries.map(q =>
+    new Option(`${q.id} · ${q.query} (${countDone(q.id)}/${DATA.pool[q.id].length})`, q.id)));
+  if (keep) $('q').value = keep;
+  const total = DATA.queries.reduce((n, q) => n + DATA.pool[q.id].length, 0);
+  const done = DATA.queries.reduce((n, q) => n + countDone(q.id), 0);
+  $('progress').textContent = `${done} / ${total} labeled`;
+}
+
+async function save(qid, cid, label, note) {
+  const res = await fetch('/api/label', {method: 'POST', body: JSON.stringify({query_id: qid, company_id: cid, label, note})});
+  if (!res.ok) { alert('Save failed: ' + res.status); return false; }
+  (DATA.labels[qid] ||= {})[cid] = {label, note};
+  fillSelect();
+  return true;
+}
+
+function render() {
+  const qid = $('q').value, q = DATA.queries.find(q => q.id === qid);
+  $('query').textContent = q.query;
+  $('list').replaceChildren(...DATA.pool[qid].map(cid => {
+    const c = card(DATA.companies[cid]), bar = el('div', 'bar'), cur = labelOf(qid, cid);
+    const note = el('input'); note.placeholder = 'note (optional)'; note.value = cur.note || '';
+    const buttons = ['match', 'partial', 'no'].map(v => {
+      const b = el('button', cur.label === v ? 'on' : '', v); b.dataset.v = v;
+      b.onclick = async () => {
+        if (await save(qid, cid, v, note.value)) {
+          buttons.forEach(x => x.classList.toggle('on', x === b)); c.classList.add('done');
+        }
+      };
+      return b;
+    });
+    note.onchange = () => { const l = labelOf(qid, cid).label; if (l) save(qid, cid, l, note.value); };
+    bar.append(...buttons, note);
+    c.prepend(bar);
+    if (cur.label) c.classList.add('done');
+    return c;
+  }));
+  window.scrollTo(0, 0);
+}
+
+(async () => {
+  DATA = await (await fetch('/api/data')).json();
+  fillSelect();
+  $('q').onchange = render;
+  render();
+})();
+</script>
