@@ -32,6 +32,8 @@ def main():
     print(f"{args.query}\n{stats}\n")
     if spec["unverifiable"]:
         print(f"Can't be checked from company profiles: {', '.join(spec['unverifiable'])}\n")
+    if spec["unchecked_regions"]:
+        print(f"Location not filtered, region not known: {', '.join(spec['unchecked_regions'])}\n")
     for r in results:
         missing = f" (missing: {', '.join(r['missing'])})" if r["missing"] else ""
         print(f"{r['label']:7}  {r['name']}  [{r['id']}]{missing}\n         {r['reason']}")

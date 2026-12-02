@@ -3,6 +3,7 @@ import hashlib
 import json
 import threading
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
@@ -18,6 +19,7 @@ if CACHE.exists():
         _cache[r["key"]] = r["answer"]
 
 calls = 0  # real (uncached) calls, for the cost numbers
+asked = Counter()  # every request, cached or not, by kind: what a run costs without the cache
 
 
 def ask(prompt, schema, model=MODEL, think=False):
@@ -26,6 +28,8 @@ def ask(prompt, schema, model=MODEL, think=False):
     think=True lets the model reason before answering: better on hard cases, roughly 20x slower.
     """
     global calls
+    with _lock:
+        asked["think" if think else "fast"] += 1
     # think only joins the key when on, so answers cached before it existed stay valid
     key = hashlib.sha256(json.dumps([model, prompt, schema] + ([True] if think else [])).encode()).hexdigest()
     if key in _cache:

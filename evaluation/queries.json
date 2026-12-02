@@ -10,5 +10,11 @@
   {"id": "q09", "split": "tune", "query": "Fast-growing fintech companies competing with traditional banks in Europe."},
   {"id": "q10", "split": "tune", "query": "E-commerce companies using Shopify or similar platforms"},
   {"id": "q11", "split": "tune", "query": "Renewable energy equipment manufacturers in Scandinavia"},
-  {"id": "q12", "split": "tune", "query": "Companies that manufacture or supply critical components for electric vehicle battery production"}
+  {"id": "q12", "split": "tune", "query": "Companies that manufacture or supply critical components for electric vehicle battery production"},
+  {"id": "t01", "split": "test", "query": "Security companies in Western Europe"},
+  {"id": "t02", "split": "test", "query": "Companies with a generally-loved CEO and above 10,000 employees in the US."},
+  {"id": "t03", "split": "test", "query": "Only B2C companies with at least 1B revenue."},
+  {"id": "t04", "split": "test", "query": "Oil and gas companies in Eastern Europe"},
+  {"id": "t05", "split": "test", "query": "Public companies founded before 2005 that use green energy."},
+  {"id": "t06", "split": "test", "query": "Companies that could supply car parts for a D2C brand."}
 ]
