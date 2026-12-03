@@ -3,6 +3,71 @@
 Decides which companies truly match a user's query (Veridion Intent Qualification assignment).
 Design, results and failure modes are in WRITEUP.md.
 
+**To see results without installing anything:** open `results/`. There is one file per query (the 12 from the brief
+and 6 held-out ones), with every company the system accepted, its label (match or partial) and the reason.
+
+## Usage
+
+You need Python 3.10+ and about 6 GB of disk space for the two local models. Nothing is paid, and no API key is needed.
+
+**1. Get the code and install the Python packages**
+
+```bash
+git clone https://github.com/ValentinStefanescu22/company-intent-qualification.git
+cd company-intent-qualification
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+```
+
+**2. Add the data.** Put the provided `companies.jsonl` in the `data/` folder (it isn't committed).
+
+**3. Install [Ollama](https://ollama.com) and download the two models**
+
+```bash
+ollama pull qwen3:8b
+ollama pull nomic-embed-text
+```
+
+**4. Start Ollama** in a separate terminal and leave it open:
+
+```bash
+OLLAMA_NUM_PARALLEL=2 OLLAMA_CONTEXT_LENGTH=4096 ollama serve
+```
+
+(If the Ollama desktop app is already running, quit it first, or skip this step and accept its default settings.)
+
+**5. Run a query** from the project folder:
+
+```bash
+.venv/bin/python solution.py "Pharmaceutical companies in Switzerland"
+```
+
+Output looks like this:
+
+```
+Pharmaceutical companies in Switzerland
+{'companies': 457, 'passed_gate': 43, 'judged': 43, 'rechecked': 1, 'llm_requests': {'fast': 44, 'think': 1}, ...}
+
+match    MSD  [msd.ch]
+         Mainly: Develops, manufactures, and commercializes pharmaceutical products and vaccines (core, from core_offerings)
+match    IBSA  [ibsagroup.com]
+         Mainly: Pharmaceutical product development and distribution (core, from core_offerings)
+...
+```
+
+Each line is a company the system accepted: `match` or `partial`, its name and website, what it mainly does, and the
+profile field the decision came from. Companies judged `no` are not shown. Above the list it also says when part of the
+query can't be checked from a profile (like "generally-loved CEO"), or when a region isn't known and location wasn't filtered.
+
+**Other ways to run it**
+
+```bash
+.venv/bin/python solution.py "..." --json   # the same result as JSON
+.venv/bin/python solution.py                # every query in evaluation/queries.json, saved to results/
+```
+
+**How long it takes.** On a laptop a new query takes about 5–10 minutes: the local model judges up to 50 companies.
+The first run also embeds all companies once (a few minutes). Both are cached in `data/`, so repeating a query is instant.
+
 ## How it works
 
 1. **Parser**: turns the query into hard conditions (countries, regions, employees, revenue, founding year,
@@ -17,42 +82,13 @@ Design, results and failure modes are in WRITEUP.md.
 ## Layout
 
 - `solution.py`: the entry point, runs one query or all of them.
-- `results/`: the output for all 18 queries (the 12 from the brief and 6 held-out ones), one JSON file per query.
+- `results/`: the output for all 18 queries, one JSON file per query: the parsed query (`spec`), counters (`stats`:
+  how many companies passed the gate, how many were judged, LLM requests) and the accepted companies.
 - `qualifier/`: the system, one file per step (`parser.py`, `pipeline.py` with the field gate, `embeddings.py`,
   `judge.py`), plus `llm.py` (Ollama calls and cache) and `data.py` (loading and cleaning).
 - `evaluation/`: hand labels, test queries, the labeling page and the comparison with the baselines.
 - `analysis/`: data exploration done before building.
 - `tests/`: small checks for loading, the gate, regions and number parsing.
-
-## Setup
-
-```bash
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-```
-
-Install [Ollama](https://ollama.com), then:
-
-```bash
-ollama pull qwen3:8b
-ollama pull nomic-embed-text
-OLLAMA_NUM_PARALLEL=2 OLLAMA_CONTEXT_LENGTH=4096 ollama serve
-```
-
-Put the provided `companies.jsonl` in `data/` (not committed).
-
-## Run
-
-```bash
-.venv/bin/python solution.py "Pharmaceutical companies in Switzerland"
-.venv/bin/python solution.py "..." --json
-.venv/bin/python solution.py            # every query in evaluation/queries.json, saved to results/
-```
-
-The first run embeds all companies (cached in `data/company_emb.npz`). LLM answers are cached in `data/llm_cache.jsonl`,
-so repeating a query is fast.
-
-Each file in `results/` has the parsed query (`spec`), counters (`stats`: how many companies passed the gate, how
-many were judged, LLM requests) and the accepted companies with their label, the reason and any missing field.
 
 ## Evaluation
 
