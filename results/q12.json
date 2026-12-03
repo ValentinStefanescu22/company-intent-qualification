@@ -1,0 +1,464 @@
+{
+  "query": "Companies that manufacture or supply critical components for electric vehicle battery production",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that manufactures or supplies critical components used in the production of electric vehicle batteries.",
+    "unverifiable": [],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 457,
+    "judged": 50,
+    "rechecked": 1,
+    "llm_requests": {
+      "fast": 51,
+      "think": 1
+    }
+  },
+  "results": [
+    {
+      "id": "RJETech",
+      "name": "RJETech",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of electric vehicle batteries and energy storage products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.791
+    },
+    {
+      "id": "nascentmaterials.com",
+      "name": "Nascent Materials",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery cathode materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.789
+    },
+    {
+      "id": "solidpowerbattery.com",
+      "name": "Solid Power",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of solid-state battery technology and sulfide solid electrolytes (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.787
+    },
+    {
+      "id": "ReFire_ev",
+      "name": "ReFire_ev",
+      "label": "match",
+      "reason": "Mainly: Manufacturer and supplier of EV lithium ion batteries and charging infrastructure (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.785
+    },
+    {
+      "id": "polyenergy.tech",
+      "name": "Poly Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of battery materials and energy storage solutions (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.772
+    },
+    {
+      "id": "solidedgesolution.com",
+      "name": "SolidEdge Solution",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of solid-state lithium battery materials and components (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.772
+    },
+    {
+      "id": "rjetech.com",
+      "name": "RJETech",
+      "label": "match",
+      "reason": "Mainly: Electric vehicle battery manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.772
+    },
+    {
+      "id": "greenbatt.ch",
+      "name": "Greenbatt Technology",
+      "label": "match",
+      "reason": "Mainly: Battery cell manufacturing and technology development (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.772
+    },
+    {
+      "id": "cidecell.com",
+      "name": "CIDEcell",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of customized battery components and cells (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.77
+    },
+    {
+      "id": "ad-lib.cn",
+      "name": "Anda Technology",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery components and systems (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.768
+    },
+    {
+      "id": "mitrachem.com",
+      "name": "Mitra Chem",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.768
+    },
+    {
+      "id": "feovaenergy.com",
+      "name": "FeovaEnergy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.767
+    },
+    {
+      "id": "scusne.com",
+      "name": "Wanbang New Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of energy materials and solid-state battery components (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.767
+    },
+    {
+      "id": "chargecccv.com",
+      "name": "Charge CCCV",
+      "label": "match",
+      "reason": "Mainly: Lithium-ion battery technology development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.765
+    },
+    {
+      "id": "nuvvon.com",
+      "name": "Nuvvon",
+      "label": "match",
+      "reason": "Mainly: Solid-state lithium metal battery development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.764
+    },
+    {
+      "id": "nextechbatteries.com",
+      "name": "NexTech Batteries",
+      "label": "match",
+      "reason": "Mainly: Lithium-sulfur battery technology development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.761
+    },
+    {
+      "id": "polyentech.com",
+      "name": "POLYENTECH",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of battery materials and solid-state batteries (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.761
+    },
+    {
+      "id": "quantumscape.com",
+      "name": "QuantumScape",
+      "label": "match",
+      "reason": "Mainly: Solid-state lithium-metal battery technology development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "thehisun.com",
+      "name": "Hisun",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of new energy battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "dongdaochina.cn",
+      "name": "Dongdao New Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.755
+    },
+    {
+      "id": "atsmlab.en.alibaba.com",
+      "name": "Shenzhen Atsm Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium battery materials and related equipment (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.754
+    },
+    {
+      "id": "kunlunchem.com.cn",
+      "name": "Kunlun New Materials",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery electrolytes (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.751
+    },
+    {
+      "id": "russianstorage.ru",
+      "name": "RUSTOR",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery cathode materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.749
+    },
+    {
+      "id": "goodtimebattery.com",
+      "name": "GuTai Battery Technology",
+      "label": "match",
+      "reason": "Mainly: Solid-state battery material development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.747
+    },
+    {
+      "id": "pennenergy.cn",
+      "name": "Fengyang Pengen",
+      "label": "match",
+      "reason": "Mainly: Lithium-ion battery manufacturing and related technologies (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.747
+    },
+    {
+      "id": "altmin.in",
+      "name": "Altmin",
+      "label": "match",
+      "reason": "Mainly: Battery materials manufacturing and development (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.746
+    },
+    {
+      "id": "ayxxgbyy.com.cn",
+      "name": "East Saint先行",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery cathode materials and electric vehicle battery packs (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.746
+    },
+    {
+      "id": "rusaccum.ru",
+      "name": "Rusaccum",
+      "label": "match",
+      "reason": "Mainly: Solid-state battery development and lithium-ion battery manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.743
+    },
+    {
+      "id": "hunanyide.com",
+      "name": "Yide New Energy",
+      "label": "match",
+      "reason": "Mainly: Lithium-Ion Battery Anode Material Manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.743
+    },
+    {
+      "id": "lionteam.com.cn",
+      "name": "Blue New Energy Technology",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.743
+    },
+    {
+      "id": "sepiontechnologies.com",
+      "name": "Sepion Technologies",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of battery separators for lithium-ion and lithium-metal batteries (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.741
+    },
+    {
+      "id": "Indonesia BTR New Energy Material",
+      "name": "Indonesia BTR New Energy Material",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion batteries and nano carbon materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.739
+    },
+    {
+      "id": "zakurobattery.com",
+      "name": "Zakuro",
+      "label": "match",
+      "reason": "Mainly: Solid-state lithium battery manufacturing and related technology development (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.736
+    },
+    {
+      "id": "e-lyte.de",
+      "name": "E-Lyte",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of electrolyte solutions for energy storage technologies (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.735
+    },
+    {
+      "id": "silienergy.kr",
+      "name": "Sili Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of battery cathode materials and provider of battery technology services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.734
+    },
+    {
+      "id": "BTR New Material Group",
+      "name": "BTR New Material Group",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.73
+    },
+    {
+      "id": "globaltechsolve.com",
+      "name": "GT Solve",
+      "label": "match",
+      "reason": "Mainly: Electric vehicle component manufacturing (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.727
+    },
+    {
+      "id": "rhinopower.fi",
+      "name": "Rhino Power",
+      "label": "match",
+      "reason": "Mainly: Manufacturer and distributor of renewable energy equipment (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.726
+    },
+    {
+      "id": "stratusmaterials.com",
+      "name": "Stratus Materials",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of manganese-rich, cobalt-free cathode materials for lithium-ion batteries (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.726
+    },
+    {
+      "id": "hengtron.com",
+      "name": "Hengchuang",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium battery cathode materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.725
+    },
+    {
+      "id": "ctlne.com",
+      "name": "Taibang New Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium battery materials and solid-state batteries (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.725
+    },
+    {
+      "id": "jsxlytech.com",
+      "name": "Xinliyuan",
+      "label": "match",
+      "reason": "Mainly: Solid-state lithium battery manufacturing and lithium material solutions (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.724
+    },
+    {
+      "id": "hunanyuneng.com",
+      "name": "Hunan Yueneng New Energy Battery Material Co., Ltd.",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery cathode materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.723
+    },
+    {
+      "id": "liongo.com.cn",
+      "name": "Nanjing Blue Solid New Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of battery electrolytes (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.72
+    },
+    {
+      "id": "tttrnet.com",
+      "name": "Hunan TianTai TianRun New Energy Technology",
+      "label": "match",
+      "reason": "Mainly: Lithium-ion battery cathode material production and recycling (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.718
+    },
+    {
+      "id": "dacia.ro",
+      "name": "Dacia",
+      "label": "match",
+      "reason": "Mainly: Manufactures and distributes passenger and commercial vehicles (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.717
+    },
+    {
+      "id": "lihongte.com",
+      "name": "Li Hongte",
+      "label": "match",
+      "reason": "Mainly: Lithium-ion battery cathode material manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.715
+    },
+    {
+      "id": "youshan.com",
+      "name": "You Shan Technology",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.712
+    },
+    {
+      "id": "shanshan.fi",
+      "name": "Shanshan Technology",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium battery anode materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.709
+    }
+  ]
+}

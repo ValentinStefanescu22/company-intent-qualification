@@ -1,0 +1,256 @@
+{
+  "query": "Companies that could supply packaging materials for a direct-to-consumer cosmetics brand",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that supplies packaging materials to direct-to-consumer cosmetics brands.",
+    "unverifiable": [],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 457,
+    "judged": 50,
+    "rechecked": 0,
+    "llm_requests": {
+      "fast": 51
+    }
+  },
+  "results": [
+    {
+      "id": "hzshengsha.com",
+      "name": "Sunshine Packaging",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturer and exporter (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.813
+    },
+    {
+      "id": "standardmold.co.kr",
+      "name": "Standard Mold",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.812
+    },
+    {
+      "id": "seycosmetics.co.uk",
+      "name": NaN,
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturing and wholesale (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.807
+    },
+    {
+      "id": "onsonpackaging.com",
+      "name": "Ningbo Onson",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.8
+    },
+    {
+      "id": "szsjpackaging.com",
+      "name": "SZ SJ Packaging",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.8
+    },
+    {
+      "id": "aurelopackaging.com.au",
+      "name": "Aurelo Packaging Co",
+      "label": "match",
+      "reason": "Mainly: Beauty packaging manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.793
+    },
+    {
+      "id": "crystalintl.com",
+      "name": "Crystal International",
+      "label": "match",
+      "reason": "Mainly: Custom packaging manufacturing for cosmetics and personal care (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.786
+    },
+    {
+      "id": "cospackaging.com.au",
+      "name": "Lesopack Cos Packaging",
+      "label": "match",
+      "reason": "Mainly: Custom cosmetic packaging manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.786
+    },
+    {
+      "id": "itoppacking.com",
+      "name": "Shenzhen Itop Cosmetic Packaging",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.782
+    },
+    {
+      "id": "sheackpkg.com",
+      "name": "SHEACK Packaging",
+      "label": "match",
+      "reason": "Mainly: Packaging solutions for consumer goods (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.782
+    },
+    {
+      "id": "cncosmeticbottles.com",
+      "name": "Shanghai Bochen Cosmetic Packaging",
+      "label": "match",
+      "reason": "Mainly: Cosmetic Packaging Manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.781
+    },
+    {
+      "id": "xuongchailominhtrang.com",
+      "name": "Minh Trang Packaging",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturer and supplier (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.772
+    },
+    {
+      "id": "yijiepackaging.en.alibaba.com",
+      "name": "Yijie Packaging",
+      "label": "match",
+      "reason": "Mainly: Cosmetic and personal care packaging manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.767
+    },
+    {
+      "id": "wenjingpack.com",
+      "name": "Wenjing Packaging",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.759
+    },
+    {
+      "id": "baolilongglasspackaging.com",
+      "name": "BAOLILONG GLASS PACKAGING",
+      "label": "match",
+      "reason": "Mainly: Custom Cosmetic Glass Packaging Manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.759
+    },
+    {
+      "id": "yonwookorea.com",
+      "name": "YONWOO",
+      "label": "match",
+      "reason": "Mainly: Cosmetic packaging solutions provider (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.758
+    },
+    {
+      "id": "Vetipak",
+      "name": "Vetipak",
+      "label": "match",
+      "reason": "Mainly: Packaging and container manufacturing for consumer goods (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "silverspurcorp.com",
+      "name": "Silver Spur",
+      "label": "match",
+      "reason": "Mainly: Packaging materials manufacturing for various industries (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.745
+    },
+    {
+      "id": "flextribe.co",
+      "name": "Flextribe",
+      "label": "match",
+      "reason": "Mainly: Eco-friendly packaging solutions provider (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.736
+    },
+    {
+      "id": "centralenvasados.com",
+      "name": "Central de Envasados",
+      "label": "match",
+      "reason": "Mainly: Custom packaging solutions for cosmetics, health, and food industries (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.734
+    },
+    {
+      "id": "avery.com",
+      "name": "Avery",
+      "label": "partial",
+      "reason": "Mainly: Label and Office Supply Manufacturing (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.741
+    },
+    {
+      "id": "unilever.ro",
+      "name": "Unilever",
+      "label": "partial",
+      "reason": "Mainly: Consumer goods distribution and retail (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.737
+    },
+    {
+      "id": "kdpharmagroup.com",
+      "name": "KD Pharma Group",
+      "label": "partial",
+      "reason": "Mainly: Pharmaceutical and Nutraceutical CDMO Services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.698
+    },
+    {
+      "id": "aoteanz.com",
+      "name": "Aotea Wellness",
+      "label": "partial",
+      "reason": "Mainly: Wellness and skincare product retail and distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.697
+    },
+    {
+      "id": "hm.com",
+      "name": "H&M Home",
+      "label": "partial",
+      "reason": "Mainly: Retail of home goods and beauty products (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.693
+    },
+    {
+      "id": "coopsleepgoods.com",
+      "name": "Coop Sleep Goods",
+      "label": "partial",
+      "reason": "Mainly: Sleep product manufacturing and retail (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.693
+    }
+  ]
+}

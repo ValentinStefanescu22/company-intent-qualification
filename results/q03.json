@@ -1,0 +1,213 @@
+{
+  "query": "Food and beverage manufacturers in France",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that manufactures food and beverage products for sale to consumers and/or other businesses.",
+    "unverifiable": [],
+    "countries": [
+      "fr"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 40,
+    "judged": 40,
+    "rechecked": 0,
+    "llm_requests": {
+      "fast": 41
+    }
+  },
+  "results": [
+    {
+      "id": "fermentingandco.fr",
+      "name": "Fermenting & Co",
+      "label": "match",
+      "reason": "Mainly: Artisanal fermented beverage production (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.779
+    },
+    {
+      "id": "pouille.eu",
+      "name": "Famille Pouille",
+      "label": "match",
+      "reason": "Mainly: Food and beverage manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.776
+    },
+    {
+      "id": "Geyer",
+      "name": "Geyer",
+      "label": "match",
+      "reason": "Mainly: Beverage manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.768
+    },
+    {
+      "id": "auvergnatcola.com",
+      "name": "Auvergnat Cola",
+      "label": "match",
+      "reason": "Mainly: Beverage manufacturer and distributor (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.762
+    },
+    {
+      "id": "elixia.bio",
+      "name": "Elixia",
+      "label": "match",
+      "reason": "Mainly: Organic limonade and agave-based beverage manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.755
+    },
+    {
+      "id": "yumi.fr",
+      "name": "Yumi",
+      "label": "match",
+      "reason": "Mainly: Organic beverage manufacturer and retailer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.755
+    },
+    {
+      "id": "club-mate.fr",
+      "name": "Club-Mate",
+      "label": "match",
+      "reason": "Mainly: Manufacturing and distributing natural, yerba mate-infused sparkling beverages (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.75
+    },
+    {
+      "id": "rivierakombucha.com",
+      "name": "Riviera Kombucha",
+      "label": "match",
+      "reason": "Mainly: Artisanal kombucha beverage production and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.742
+    },
+    {
+      "id": "greenleaf-mate.com",
+      "name": "GreenLeaf Mate",
+      "label": "match",
+      "reason": "Mainly: Natural energy beverage manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.736
+    },
+    {
+      "id": "Paniers d'Eve",
+      "name": "Paniers d'Eve",
+      "label": "match",
+      "reason": "Mainly: Food manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.728
+    },
+    {
+      "id": "lamultilocale.org",
+      "name": "LA MULTILOCALE",
+      "label": "match",
+      "reason": "Mainly: Local food and beverage production and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.724
+    },
+    {
+      "id": "lalimonaderiedeparis.com",
+      "name": "La Limonaderie de Paris",
+      "label": "match",
+      "reason": "Mainly: Artisanal sparkling beverage manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.724
+    },
+    {
+      "id": "la-pero.fr",
+      "name": "La Péro",
+      "label": "match",
+      "reason": "Mainly: Alcoholic beverage manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.717
+    },
+    {
+      "id": "kermene.fr",
+      "name": "Kermené",
+      "label": "match",
+      "reason": "Mainly: Meat product manufacturing and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.706
+    },
+    {
+      "id": "Domaine Godeau",
+      "name": "Domaine Godeau",
+      "label": "match",
+      "reason": "Mainly: Wine and beverage production (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.705
+    },
+    {
+      "id": "lessinganaise.com",
+      "name": "L'Essinganaise",
+      "label": "match",
+      "reason": "Mainly: Manufacturer and online retailer of African cuisine food products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.694
+    },
+    {
+      "id": "MILHADE Vins & Spiritueux",
+      "name": "MILHADE Vins & Spiritueux",
+      "label": "match",
+      "reason": "Mainly: Beverage manufacturer (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.691
+    },
+    {
+      "id": "Dechelette Estate",
+      "name": "Dechelette Estate",
+      "label": "match",
+      "reason": "Mainly: Wine and beverage production (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.691
+    },
+    {
+      "id": "inou.fr",
+      "name": "INOU",
+      "label": "match",
+      "reason": "Mainly: Fruit product manufacturing and retail (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.688
+    },
+    {
+      "id": "conserverie-fourmi.fr",
+      "name": "Conserverie Fourmi",
+      "label": "match",
+      "reason": "Mainly: Seasonal produce canning and preservation (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.677
+    },
+    {
+      "id": "decathlon.com",
+      "name": "Decathlon",
+      "label": "partial",
+      "reason": "Mainly: Retail of sporting goods and apparel (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.701
+    }
+  ]
+}

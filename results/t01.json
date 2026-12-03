@@ -1,0 +1,328 @@
+{
+  "query": "Security companies in Western Europe",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that provides security services to individuals, businesses, and organizations.",
+    "unverifiable": [],
+    "countries": [
+      "ad",
+      "at",
+      "be",
+      "ch",
+      "cy",
+      "de",
+      "dk",
+      "es",
+      "fi",
+      "fr",
+      "gb",
+      "gr",
+      "ie",
+      "is",
+      "it",
+      "li",
+      "lu",
+      "mc",
+      "mt",
+      "nl",
+      "no",
+      "pt",
+      "se",
+      "sm",
+      "va"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 251,
+    "judged": 50,
+    "rechecked": 1,
+    "llm_requests": {
+      "fast": 51,
+      "think": 1
+    }
+  },
+  "results": [
+    {
+      "id": "atos.net",
+      "name": "Atos",
+      "label": "partial",
+      "reason": "Mainly: Information technology services and digital transformation solutions (secondary, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.725
+    },
+    {
+      "id": "safebridge.es",
+      "name": "Safebridge",
+      "label": "partial",
+      "reason": "Mainly: Provides cloud-based HR management solutions and consulting services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.707
+    },
+    {
+      "id": "ascia.pt",
+      "name": "ASCIA",
+      "label": "partial",
+      "reason": "Mainly: Provides HR technology solutions and consulting services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.703
+    },
+    {
+      "id": "zellis.com",
+      "name": "Zellis",
+      "label": "partial",
+      "reason": "Mainly: Provides AI-enabled HR, payroll, and workforce management software and services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.7
+    },
+    {
+      "id": "educos.eu",
+      "name": "Educos",
+      "label": "partial",
+      "reason": "Mainly: Provides HR and payroll software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.697
+    },
+    {
+      "id": "csicompass.co.uk",
+      "name": "CSI Compass",
+      "label": "partial",
+      "reason": "Mainly: Provides engineering and commissioning services for construction and residential projects (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.695
+    },
+    {
+      "id": "globant.com",
+      "name": "Globant",
+      "label": "partial",
+      "reason": "Mainly: Provides AI-driven software development and digital transformation services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.695
+    },
+    {
+      "id": "moorepay.co.uk",
+      "name": "Moorepay",
+      "label": "partial",
+      "reason": "Mainly: Provides payroll and HR services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.694
+    },
+    {
+      "id": "jooma-paye.fr",
+      "name": "Jooma",
+      "label": "partial",
+      "reason": "Mainly: Digital HR and Payroll Management Services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.693
+    },
+    {
+      "id": "paychex.de",
+      "name": "Paychex",
+      "label": "partial",
+      "reason": "Mainly: Provides payroll and HR management services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.691
+    },
+    {
+      "id": "tietoevry.com",
+      "name": "Tietoevry",
+      "label": "partial",
+      "reason": "Mainly: Provides IT consulting and digital transformation services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.69
+    },
+    {
+      "id": "easykassa.at",
+      "name": "EasyKassa",
+      "label": "partial",
+      "reason": "Mainly: Provides payment processing and IT solutions for businesses (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.689
+    },
+    {
+      "id": "quarksup.com",
+      "name": "quarksUp",
+      "label": "partial",
+      "reason": "Mainly: Provides HR management software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.684
+    },
+    {
+      "id": "Personio",
+      "name": "Personio",
+      "label": "partial",
+      "reason": "Mainly: Provides HR technology and software solutions for managing employee data and processes (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.682
+    },
+    {
+      "id": "uman.pt",
+      "name": "uMan Xpert",
+      "label": "partial",
+      "reason": "Mainly: Provides HR management software and consulting services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.681
+    },
+    {
+      "id": "platfohrm.com",
+      "name": "Platfohrm",
+      "label": "partial",
+      "reason": "Mainly: Provides HR consulting, software, and training services to businesses (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.681
+    },
+    {
+      "id": "youserve.nl",
+      "name": "Visma YouServe",
+      "label": "partial",
+      "reason": "Mainly: Provides HR and payroll software and services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.68
+    },
+    {
+      "id": "kapsoon.io",
+      "name": "Kapsoon",
+      "label": "partial",
+      "reason": "Mainly: Provides digital HR management software solutions for insurance agents and brokers (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.679
+    },
+    {
+      "id": "staffngo.com",
+      "name": "Staff & Go",
+      "label": "partial",
+      "reason": "Mainly: HR and payroll software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.675
+    },
+    {
+      "id": "teneatalent.com",
+      "name": "Tenea Talent",
+      "label": "partial",
+      "reason": "Mainly: Provides HR management and related software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.674
+    },
+    {
+      "id": "novrh.com",
+      "name": "NOVRH",
+      "label": "partial",
+      "reason": "Mainly: HR and payroll software development (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.672
+    },
+    {
+      "id": "novative.com",
+      "name": "Novative",
+      "label": "partial",
+      "reason": "Mainly: Provides HR and payroll outsourcing services and software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.669
+    },
+    {
+      "id": "sesamehr.es",
+      "name": "Sesame HR",
+      "label": "partial",
+      "reason": "Mainly: Provides HR software solutions and consulting services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.668
+    },
+    {
+      "id": "brinks.nl",
+      "name": "Brink's Solutions Nederland",
+      "label": "partial",
+      "reason": "Mainly: Provides cash management and payment solutions for businesses (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.667
+    },
+    {
+      "id": "sesamehr.com",
+      "name": "Sesame HR",
+      "label": "partial",
+      "reason": "Mainly: Provides HR software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.666
+    },
+    {
+      "id": "trakstar.nl",
+      "name": "Trakstar",
+      "label": "partial",
+      "reason": "Mainly: Provides HR management and performance management software and consulting services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.663
+    },
+    {
+      "id": "infer.systems",
+      "name": "Infer Systems",
+      "label": "partial",
+      "reason": "Mainly: Provides AI and machine learning solutions for business outcomes (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.663
+    },
+    {
+      "id": "hrware.de",
+      "name": "HRWare Consulting",
+      "label": "partial",
+      "reason": "Mainly: Provides HR software and consulting services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.661
+    },
+    {
+      "id": "bizneo.com",
+      "name": "Bizneo HR",
+      "label": "partial",
+      "reason": "Mainly: Provides HR software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.66
+    },
+    {
+      "id": "bcs.nl",
+      "name": "BCS HR Software",
+      "label": "partial",
+      "reason": "Mainly: Provides HR management and payroll software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.658
+    },
+    {
+      "id": "globalhruk.com",
+      "name": "Global HR",
+      "label": "partial",
+      "reason": "Mainly: Provides HR software solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.658
+    }
+  ]
+}

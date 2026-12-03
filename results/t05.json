@@ -1,0 +1,266 @@
+{
+  "query": "Public companies founded before 2005 that use green energy.",
+  "spec": {
+    "numeric": [
+      {
+        "field": "year_founded",
+        "op": "<",
+        "value": 2005.0,
+        "quote": "founded before 2005"
+      }
+    ],
+    "is_public": true,
+    "role": "A company that uses green energy as part of its operations.",
+    "unverifiable": [
+      "use green energy"
+    ],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 37,
+    "judged": 37,
+    "rechecked": 1,
+    "llm_requests": {
+      "fast": 38,
+      "think": 1
+    }
+  },
+  "results": [
+    {
+      "id": "emcorgroup.com",
+      "name": "EMCOR Group",
+      "label": "match",
+      "reason": "Mainly: Provides mechanical and electrical construction services, energy infrastructure solutions, and facilities management (core, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.709
+    },
+    {
+      "id": "romgaz.ro",
+      "name": "Romgaz",
+      "label": "match",
+      "reason": "Mainly: Natural gas exploration, production, and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.708
+    },
+    {
+      "id": "vestas.com",
+      "name": "Vestas",
+      "label": "match",
+      "reason": "Mainly: Wind turbine manufacturing and renewable energy solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.707
+    },
+    {
+      "id": "quantaservices.com",
+      "name": "Quanta Services",
+      "label": "match",
+      "reason": "Mainly: Infrastructure contracting and engineering services for energy and communications (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.701
+    },
+    {
+      "id": "tutorperini.com",
+      "name": "Tutor Perini",
+      "label": "match",
+      "reason": "Mainly: Construction services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.627
+    },
+    {
+      "id": "wipro.com",
+      "name": "Wipro",
+      "label": "partial",
+      "reason": "Mainly: Technology consulting and IT services (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.682
+    },
+    {
+      "id": "genpact.com",
+      "name": "Genpact",
+      "label": "partial",
+      "reason": "Mainly: Information technology services and business process outsourcing (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.681
+    },
+    {
+      "id": "epam.com",
+      "name": "EPAM",
+      "label": "partial",
+      "reason": "Mainly: Software engineering and digital transformation services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.679
+    },
+    {
+      "id": "fluor.com",
+      "name": "Fluor",
+      "label": "partial",
+      "reason": "Mainly: Engineering, procurement, and construction services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.673
+    },
+    {
+      "id": "asgn.com",
+      "name": "ASGN",
+      "label": "partial",
+      "reason": "Mainly: IT consulting and professional staffing services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.664
+    },
+    {
+      "id": "cgi.com",
+      "name": "CGI",
+      "label": "partial",
+      "reason": "Mainly: IT consulting and software development (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.662
+    },
+    {
+      "id": "mphasis.com",
+      "name": "Mphasis",
+      "label": "partial",
+      "reason": "Mainly: Information technology services and consulting (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.656
+    },
+    {
+      "id": "globant.com",
+      "name": "Globant",
+      "label": "partial",
+      "reason": "Mainly: IT and software development services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.654
+    },
+    {
+      "id": "tcs.com",
+      "name": "Tata Consultancy Services",
+      "label": "partial",
+      "reason": "Mainly: IT consulting and outsourcing services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.651
+    },
+    {
+      "id": "concentrix.com",
+      "name": "Concentrix",
+      "label": "partial",
+      "reason": "Mainly: Technology and services company providing enterprise solutions and outsourcing (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.651
+    },
+    {
+      "id": "skanska.com",
+      "name": "Skanska",
+      "label": "partial",
+      "reason": "Mainly: Construction and development services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.651
+    },
+    {
+      "id": "fujitsu.com",
+      "name": "Fujitsu",
+      "label": "partial",
+      "reason": "Mainly: Provides IT services and digital transformation solutions (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.649
+    },
+    {
+      "id": "tietoevry.com",
+      "name": "Tietoevry",
+      "label": "partial",
+      "reason": "Mainly: Software development and IT consulting services (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.649
+    },
+    {
+      "id": "atos.net",
+      "name": "Atos",
+      "label": "partial",
+      "reason": "Mainly: Information technology services and digital transformation solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.644
+    },
+    {
+      "id": "homedepot.com",
+      "name": "The Home Depot",
+      "label": "partial",
+      "reason": "Mainly: Home improvement retail and services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.64
+    },
+    {
+      "id": "pultegroup.com",
+      "name": "PulteGroup",
+      "label": "partial",
+      "reason": "Mainly: Homebuilding and residential property development (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.638
+    },
+    {
+      "id": "lululemon.com",
+      "name": "Lululemon",
+      "label": "partial",
+      "reason": "Mainly: Retailer of technical apparel and athletic footwear (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.632
+    },
+    {
+      "id": "nttdata.com",
+      "name": "NTT DATA",
+      "label": "partial",
+      "reason": "Mainly: IT consulting and services (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.632
+    },
+    {
+      "id": "walmart.com",
+      "name": "Walmart",
+      "label": "partial",
+      "reason": "Mainly: Retail and consumer goods distribution (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.624
+    },
+    {
+      "id": "leidos.com",
+      "name": "Leidos",
+      "label": "partial",
+      "reason": "Mainly: Systems integrator and IT services provider (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.623
+    },
+    {
+      "id": "lonza.com",
+      "name": "Lonza",
+      "label": "partial",
+      "reason": "Mainly: Pharmaceutical and biotechnology manufacturing services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.617
+    }
+  ]
+}

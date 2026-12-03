@@ -1,0 +1,331 @@
+{
+  "query": "Pharmaceutical companies in Switzerland",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that develops, manufactures, and distributes pharmaceutical products for healthcare purposes.",
+    "unverifiable": [],
+    "countries": [
+      "ch"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 43,
+    "judged": 43,
+    "rechecked": 1,
+    "llm_requests": {
+      "fast": 44,
+      "think": 1
+    }
+  },
+  "results": [
+    {
+      "id": "msd.ch",
+      "name": "MSD",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and commercializes pharmaceutical products and vaccines (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.811
+    },
+    {
+      "id": "ibsagroup.com",
+      "name": "IBSA",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical product development and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.801
+    },
+    {
+      "id": "trbchemedica.com",
+      "name": "TRB Chemedica",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes pharmaceutical products and medical devices (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.797
+    },
+    {
+      "id": "novartis.com",
+      "name": "Novartis",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes pharmaceutical products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.795
+    },
+    {
+      "id": "menarini.ch",
+      "name": "A. Menarini",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes pharmaceutical products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.793
+    },
+    {
+      "id": "carbogen-amcis.com",
+      "name": "CARBOGEN AMCIS",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical Contract Development and Manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.787
+    },
+    {
+      "id": "lonza.com",
+      "name": "Lonza",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical product development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.781
+    },
+    {
+      "id": "helsinn.com",
+      "name": "Helsinn",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical research, development, and commercialization (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.781
+    },
+    {
+      "id": "idorsia.com",
+      "name": "Idorsia",
+      "label": "match",
+      "reason": "Mainly: Develops and commercializes small molecule therapeutics (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.781
+    },
+    {
+      "id": "ompharma.com",
+      "name": "OM Pharma",
+      "label": "match",
+      "reason": "Mainly: Develops and commercializes biopharmaceutical products for the prevention and treatment of infections and vascular diseases (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.78
+    },
+    {
+      "id": "acino.swiss",
+      "name": "Acino",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical product development, manufacturing, and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.779
+    },
+    {
+      "id": "octapharma.com",
+      "name": "Octapharma",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes human protein-based therapies (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.779
+    },
+    {
+      "id": "kdpharmagroup.com",
+      "name": "KD Pharma Group",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical and nutraceutical CDMO services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.778
+    },
+    {
+      "id": "cordenpharma.com",
+      "name": "CordenPharma",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical contract development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.773
+    },
+    {
+      "id": "abelapharm.ch",
+      "name": "AbelaPharm",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes dietary and pharmaceutical supplements (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.77
+    },
+    {
+      "id": "ferring.com",
+      "name": "Ferring",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes pharmaceutical products for reproductive medicine, maternal health, gastroenterology, urology, and microbiome research (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.767
+    },
+    {
+      "id": "nestlehealthscience.com",
+      "name": "Nestlé Health Science",
+      "label": "match",
+      "reason": "Mainly: Develops and manufactures pharmaceutical and nutritional solutions for healthcare (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.765
+    },
+    {
+      "id": "debiopharm.com",
+      "name": "Debiopharm",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and commercializes prescription drugs for oncology and bacterial infections (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.765
+    },
+    {
+      "id": "siegfried.ch",
+      "name": "Siegfried",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical manufacturing and development services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.765
+    },
+    {
+      "id": "tillotts.com",
+      "name": "Tillotts Pharma",
+      "label": "match",
+      "reason": "Mainly: Develops and markets pharmaceutical products for gastroenterology (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.765
+    },
+    {
+      "id": "aeriepharma.com",
+      "name": "Alcon",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes ophthalmic pharmaceutical products and services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.762
+    },
+    {
+      "id": "bachem.com",
+      "name": "Bachem",
+      "label": "match",
+      "reason": "Mainly: Develops and manufactures peptides and oligonucleotides for research, clinical, and commercial use (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.761
+    },
+    {
+      "id": "sumitomo-pharma.com",
+      "name": "Sumitomo Pharma Switzerland",
+      "label": "match",
+      "reason": "Mainly: Pharmaceutical manufacturing and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.759
+    },
+    {
+      "id": "capsugel.com",
+      "name": "Lonza Capsules & Health Ingredients",
+      "label": "match",
+      "reason": "Mainly: Manufacturing and supplying pharmaceutical and nutraceutical capsules and ingredients (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.759
+    },
+    {
+      "id": "galderma.com",
+      "name": "Galderma",
+      "label": "match",
+      "reason": "Mainly: Develops, manufactures, and distributes dermatological treatments and skincare products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.751
+    },
+    {
+      "id": "polypeptide.com",
+      "name": "PolyPeptide",
+      "label": "match",
+      "reason": "Mainly: Provides peptide and oligonucleotide-based active pharmaceutical ingredient manufacturing and development services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.748
+    },
+    {
+      "id": "celonic.com",
+      "name": "Celonic",
+      "label": "match",
+      "reason": "Mainly: Biologics development and manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.747
+    },
+    {
+      "id": "crisprtx.com",
+      "name": "CRISPR Therapeutics",
+      "label": "match",
+      "reason": "Mainly: Develops gene-based medicines and gene editing therapies (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.725
+    },
+    {
+      "id": "adctherapeutics.com",
+      "name": "ADC Therapeutics",
+      "label": "match",
+      "reason": "Mainly: Develops and commercializes antibody drug conjugates for cancer treatment (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.725
+    },
+    {
+      "id": "dndi.org",
+      "name": "Drugs for Neglected Diseases initiative",
+      "label": "match",
+      "reason": "Mainly: Drug development and research for neglected diseases (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.714
+    },
+    {
+      "id": "alivedx.com",
+      "name": "AliveDx",
+      "label": "match",
+      "reason": "Mainly: Develops and supplies diagnostic products and platforms for clinical laboratories (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.695
+    },
+    {
+      "id": "stallergenesgreer.com",
+      "name": "Stallergenes Greer",
+      "label": "match",
+      "reason": "Mainly: Develops and commercializes allergen immunotherapy products for allergies (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.691
+    },
+    {
+      "id": "teoxane.com",
+      "name": "Teoxane",
+      "label": "partial",
+      "reason": "Mainly: Develops and manufactures hyaluronic acid-based dermal fillers and dermocosmetics for aesthetic medicine (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.753
+    },
+    {
+      "id": "psi-cro.com",
+      "name": "PSI CRO",
+      "label": "partial",
+      "reason": "Mainly: Provides clinical research services for pharmaceutical and biotech companies (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.712
+    }
+  ]
+}

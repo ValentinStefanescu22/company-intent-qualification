@@ -1,0 +1,116 @@
+{
+  "query": "Oil and gas companies in Eastern Europe",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that explores, extracts, and produces oil and gas resources in Eastern Europe.",
+    "unverifiable": [],
+    "countries": [
+      "al",
+      "ba",
+      "bg",
+      "by",
+      "cz",
+      "ee",
+      "hr",
+      "hu",
+      "lt",
+      "lv",
+      "md",
+      "me",
+      "mk",
+      "pl",
+      "ro",
+      "rs",
+      "ru",
+      "si",
+      "sk",
+      "ua",
+      "xk"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 34,
+    "judged": 34,
+    "rechecked": 0,
+    "llm_requests": {
+      "fast": 35
+    }
+  },
+  "results": [
+    {
+      "id": "omv.ro",
+      "name": "OMV",
+      "label": "match",
+      "reason": "Mainly: Oil and natural gas exploration, production, refining, and marketing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.761
+    },
+    {
+      "id": "romgaz.ro",
+      "name": "Romgaz",
+      "label": "match",
+      "reason": "Mainly: Natural gas exploration, production, and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.755
+    },
+    {
+      "id": "rompetrol.ro",
+      "name": "Rompetrol",
+      "label": "match",
+      "reason": "Mainly: Petroleum refining and fuel distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.741
+    },
+    {
+      "id": "rompetrol.com",
+      "name": "Rompetrol",
+      "label": "match",
+      "reason": "Mainly: Refining and retailing petroleum products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.737
+    },
+    {
+      "id": "oscars.ro",
+      "name": "OSCAR",
+      "label": "match",
+      "reason": "Mainly: Oil and gas distribution and trading (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.713
+    },
+    {
+      "id": "transgaz.ro",
+      "name": "Transgaz",
+      "label": "match",
+      "reason": "Mainly: Natural gas transmission and infrastructure management (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.708
+    },
+    {
+      "id": "valtec.nl",
+      "name": "Valtec",
+      "label": "partial",
+      "reason": "Mainly: Industrial and automotive lubricants and related products distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.698
+    },
+    {
+      "id": "vt-i.eu",
+      "name": "Valbur",
+      "label": "partial",
+      "reason": "Mainly: Petroleum Products Trading and Logistics (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.68
+    }
+  ]
+}

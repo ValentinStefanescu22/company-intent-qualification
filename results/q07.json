@@ -1,0 +1,511 @@
+{
+  "query": "B2B SaaS companies providing HR solutions in Europe",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that provides HR solutions to other businesses through software as a service (SaaS).",
+    "unverifiable": [],
+    "countries": [
+      "ad",
+      "al",
+      "at",
+      "ba",
+      "be",
+      "bg",
+      "by",
+      "ch",
+      "cy",
+      "cz",
+      "de",
+      "dk",
+      "ee",
+      "es",
+      "fi",
+      "fr",
+      "gb",
+      "gr",
+      "hr",
+      "hu",
+      "ie",
+      "is",
+      "it",
+      "li",
+      "lt",
+      "lu",
+      "lv",
+      "mc",
+      "md",
+      "me",
+      "mk",
+      "mt",
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ro",
+      "rs",
+      "se",
+      "si",
+      "sk",
+      "sm",
+      "tr",
+      "ua",
+      "va",
+      "xk"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 284,
+    "judged": 50,
+    "rechecked": 49,
+    "llm_requests": {
+      "fast": 51,
+      "think": 49
+    }
+  },
+  "results": [
+    {
+      "id": "tobahrsolutions.be",
+      "name": "Toba HR Solutions",
+      "label": "match",
+      "reason": "Mainly: HR software solutions provider (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.801
+    },
+    {
+      "id": "asys.fr",
+      "name": "Asys",
+      "label": "match",
+      "reason": "Mainly: HR management software via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.801
+    },
+    {
+      "id": "globalhruk.com",
+      "name": "Global HR",
+      "label": "match",
+      "reason": "Mainly: HR software development and delivery via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.799
+    },
+    {
+      "id": "iconhrsoftware.azurewebsites.net",
+      "name": "ICON HR",
+      "label": "match",
+      "reason": "Mainly: Provides cloud-based HR software solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.796
+    },
+    {
+      "id": "sesamehr.pt",
+      "name": "Sesame HR",
+      "label": "match",
+      "reason": "Mainly: HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.794
+    },
+    {
+      "id": "bcs.nl",
+      "name": "BCS HR Software",
+      "label": "match",
+      "reason": "Mainly: HR management and payroll administration software development and delivery (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.794
+    },
+    {
+      "id": "educos.eu",
+      "name": "Educos",
+      "label": "match",
+      "reason": "Mainly: Provides HRIS and payroll solutions via cloud-based SaaS platform (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.793
+    },
+    {
+      "id": "foederis.ch",
+      "name": "Foederis",
+      "label": "match",
+      "reason": "Mainly: HR software development and distribution via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.793
+    },
+    {
+      "id": "sesamehr.com",
+      "name": "Sesame HR",
+      "label": "match",
+      "reason": "Mainly: Provides HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.792
+    },
+    {
+      "id": "team2go.es",
+      "name": "Team2go",
+      "label": "match",
+      "reason": "Mainly: HR software solutions for businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.791
+    },
+    {
+      "id": "sesamehr.com.br",
+      "name": "Sesame HR",
+      "label": "match",
+      "reason": "Mainly: HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.786
+    },
+    {
+      "id": "crocodile.hr",
+      "name": "Crocodile",
+      "label": "match",
+      "reason": "Mainly: HR software solutions via cloud-based SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.785
+    },
+    {
+      "id": "hrware.de",
+      "name": "HRWare Consulting",
+      "label": "match",
+      "reason": "Mainly: HR software solutions and consulting (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.785
+    },
+    {
+      "id": "microtis.lu",
+      "name": "Microtis",
+      "label": "match",
+      "reason": "Mainly: HR software solutions for businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.785
+    },
+    {
+      "id": "sesamehr.es",
+      "name": "Sesame HR",
+      "label": "match",
+      "reason": "Mainly: HR software solutions provider (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.785
+    },
+    {
+      "id": "safebridge.es",
+      "name": "Safebridge",
+      "label": "match",
+      "reason": "Mainly: Cloud-based HR solutions and HR software development (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.781
+    },
+    {
+      "id": "ukhrcloud.com",
+      "name": "UK HR Cloud",
+      "label": "match",
+      "reason": "Mainly: HR Management System (HRMS) software solutions for compliance, legal requirements, and employee engagement (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.78
+    },
+    {
+      "id": "Personio",
+      "name": "Personio",
+      "label": "match",
+      "reason": "Mainly: HR software development via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.78
+    },
+    {
+      "id": "kapsoon.io",
+      "name": "Kapsoon",
+      "label": "match",
+      "reason": "Mainly: SaaS-based HR management platform for insurance agents and brokers (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.78
+    },
+    {
+      "id": "ciphr.com",
+      "name": "Ciphr",
+      "label": "match",
+      "reason": "Mainly: HR software and payroll solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.779
+    },
+    {
+      "id": "bizneo.com",
+      "name": "Bizneo HR",
+      "label": "match",
+      "reason": "Mainly: HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.778
+    },
+    {
+      "id": "bamboohr.eu",
+      "name": "BambooHR",
+      "label": "match",
+      "reason": "Mainly: HR management software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.778
+    },
+    {
+      "id": "sincronhr.com",
+      "name": "Sincron HR",
+      "label": "match",
+      "reason": "Mainly: HR software solutions provider (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.776
+    },
+    {
+      "id": "ascia.pt",
+      "name": "ASCIA",
+      "label": "match",
+      "reason": "Mainly: HR software and consulting services for organizations (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.774
+    },
+    {
+      "id": "sun-e.fr",
+      "name": "Sun RH",
+      "label": "match",
+      "reason": "Mainly: HR management software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.771
+    },
+    {
+      "id": "uman.pt",
+      "name": "uMan Xpert",
+      "label": "match",
+      "reason": "Mainly: SaaS HR Management Platform (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.77
+    },
+    {
+      "id": "factorialhr.de",
+      "name": "Factorial",
+      "label": "match",
+      "reason": "Mainly: HR software solutions for businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.769
+    },
+    {
+      "id": "zellis.com",
+      "name": "Zellis",
+      "label": "match",
+      "reason": "Mainly: AI-enabled HR and workforce management software as a service (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.768
+    },
+    {
+      "id": "jooma-paye.fr",
+      "name": "Jooma",
+      "label": "match",
+      "reason": "Mainly: Digital HR and payroll management via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.767
+    },
+    {
+      "id": "brightpay.ie",
+      "name": "BrightPay",
+      "label": "match",
+      "reason": "Mainly: Provides payroll and HR software solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.762
+    },
+    {
+      "id": "staffngo.com",
+      "name": "Staff & Go",
+      "label": "match",
+      "reason": "Mainly: HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.761
+    },
+    {
+      "id": "kalendarzkadrowego.pl",
+      "name": "HRappka",
+      "label": "match",
+      "reason": "Mainly: HR and payroll software development via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.76
+    },
+    {
+      "id": "moorepay.co.uk",
+      "name": "Moorepay",
+      "label": "match",
+      "reason": "Mainly: HR and payroll software solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.758
+    },
+    {
+      "id": "trakstar.nl",
+      "name": "Trakstar",
+      "label": "match",
+      "reason": "Mainly: HR management software and performance management solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.758
+    },
+    {
+      "id": "novrh.com",
+      "name": "NOVRH",
+      "label": "match",
+      "reason": "Mainly: HR and payroll software development and integration (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "quarksup.com",
+      "name": "quarksUp",
+      "label": "match",
+      "reason": "Mainly: HR management software as a service (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "novative.com",
+      "name": "Novative",
+      "label": "match",
+      "reason": "Mainly: HR and payroll outsourcing with SaaS-based HR management software (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.756
+    },
+    {
+      "id": "teneatalent.com",
+      "name": "Tenea Talent",
+      "label": "match",
+      "reason": "Mainly: HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.755
+    },
+    {
+      "id": "pandape.com",
+      "name": "Pandapé",
+      "label": "match",
+      "reason": "Mainly: HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.753
+    },
+    {
+      "id": "platfohrm.com",
+      "name": "Platfohrm",
+      "label": "match",
+      "reason": "Mainly: HR software solutions and consulting for SMEs (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.753
+    },
+    {
+      "id": "iguanahr.co.uk",
+      "name": "IguanaHR",
+      "label": "match",
+      "reason": "Mainly: HR management software as a service (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.752
+    },
+    {
+      "id": "buzzhr.co.uk",
+      "name": "Buzz HR",
+      "label": "match",
+      "reason": "Mainly: HR software solutions for small businesses via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.751
+    },
+    {
+      "id": "paychex.de",
+      "name": "Paychex",
+      "label": "match",
+      "reason": "Mainly: Provides HR and payroll management solutions via cloud-based software (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.75
+    },
+    {
+      "id": "youserve.nl",
+      "name": "Visma YouServe",
+      "label": "match",
+      "reason": "Mainly: HR and payroll software solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.748
+    },
+    {
+      "id": "cantoriel.fr",
+      "name": "Cantoriel",
+      "label": "match",
+      "reason": "Mainly: HR software development and digitalization services (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.743
+    },
+    {
+      "id": "lucca-software.es",
+      "name": "Lucca",
+      "label": "match",
+      "reason": "Mainly: Provides modular HR software solutions via SaaS (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.732
+    },
+    {
+      "id": "inpact-paie.fr",
+      "name": "INPACT",
+      "label": "match",
+      "reason": "Mainly: HR and payroll software solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.723
+    },
+    {
+      "id": "hr-campus.ch",
+      "name": "HR Campus",
+      "label": "partial",
+      "reason": "Mainly: HR consulting and software solutions (secondary, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.744
+    },
+    {
+      "id": "virtualia.fr",
+      "name": "Virtualia",
+      "label": "partial",
+      "reason": "Mainly: HR management software for the public sector (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.74
+    }
+  ]
+}

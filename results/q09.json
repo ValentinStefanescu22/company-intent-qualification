@@ -1,0 +1,271 @@
+{
+  "query": "Fast-growing fintech companies competing with traditional banks in Europe.",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that develops financial technology solutions and competes with traditional banks in the financial services sector.",
+    "unverifiable": [
+      "fast-growing",
+      "competing with traditional banks"
+    ],
+    "countries": [
+      "ad",
+      "al",
+      "at",
+      "ba",
+      "be",
+      "bg",
+      "by",
+      "ch",
+      "cy",
+      "cz",
+      "de",
+      "dk",
+      "ee",
+      "es",
+      "fi",
+      "fr",
+      "gb",
+      "gr",
+      "hr",
+      "hu",
+      "ie",
+      "is",
+      "it",
+      "li",
+      "lt",
+      "lu",
+      "lv",
+      "mc",
+      "md",
+      "me",
+      "mk",
+      "mt",
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ro",
+      "rs",
+      "se",
+      "si",
+      "sk",
+      "sm",
+      "tr",
+      "ua",
+      "va",
+      "xk"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 284,
+    "judged": 50,
+    "rechecked": 11,
+    "llm_requests": {
+      "fast": 51,
+      "think": 11
+    }
+  },
+  "results": [
+    {
+      "id": "folio.no",
+      "name": "Folio",
+      "label": "match",
+      "reason": "Mainly: Software-based banking and financial services for small businesses and self-employed individuals (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "european-pay.fr",
+      "name": "European Pay",
+      "label": "match",
+      "reason": "Mainly: Digital payment platform development and financial services solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.75
+    },
+    {
+      "id": "npi.ie",
+      "name": "New Payment Innovation",
+      "label": "match",
+      "reason": "Mainly: Payment processing and financial technology solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.75
+    },
+    {
+      "id": "easykassa.at",
+      "name": "EasyKassa",
+      "label": "match",
+      "reason": "Mainly: Payment processing and IT solutions for businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.74
+    },
+    {
+      "id": "ctcfundlimited.com",
+      "name": "CTC FUND",
+      "label": "match",
+      "reason": "Mainly: Decentralized finance (DeFi) services and blockchain-based financial solutions (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.739
+    },
+    {
+      "id": "fgcexchange.co.uk",
+      "name": "FGC Money Transfer",
+      "label": "match",
+      "reason": "Mainly: Money transfer and foreign exchange services (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.724
+    },
+    {
+      "id": "arivpay.com",
+      "name": "Ariv Pay",
+      "label": "match",
+      "reason": "Mainly: Payment processing and financial services for businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.723
+    },
+    {
+      "id": "phintech.de",
+      "name": "Phin",
+      "label": "match",
+      "reason": "Mainly: Financial account management and mobile banking platform development (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.72
+    },
+    {
+      "id": "brinks.nl",
+      "name": "Brink's Solutions Nederland",
+      "label": "match",
+      "reason": "Mainly: Payment and cash management solutions for businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.719
+    },
+    {
+      "id": "aircash.eu",
+      "name": "Aircash",
+      "label": "match",
+      "reason": "Mainly: Digital payment solutions and financial services (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.717
+    },
+    {
+      "id": "agility-fx.co.uk",
+      "name": "Agility FX",
+      "label": "match",
+      "reason": "Mainly: Provides digital foreign exchange and global payment solutions for individuals and businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.705
+    },
+    {
+      "id": "vipexchange.uk",
+      "name": "VIP Exchange",
+      "label": "match",
+      "reason": "Mainly: Financial services provider offering currency exchange, money transfer, and corporate financial solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.703
+    },
+    {
+      "id": "erfinancial.services",
+      "name": "Euro-Rijn Financial Services",
+      "label": "partial",
+      "reason": "Mainly: Provides trade financing solutions for commodity traders (generic, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.737
+    },
+    {
+      "id": "credito21.es",
+      "name": "Credito21",
+      "label": "partial",
+      "reason": "Mainly: Online credit comparison and financial advisory services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.725
+    },
+    {
+      "id": "ford.co.uk",
+      "name": "Ford Credit",
+      "label": "partial",
+      "reason": "Mainly: Automotive financing and leasing services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.712
+    },
+    {
+      "id": "rantumcapital.de",
+      "name": "Rantum Capital",
+      "label": "partial",
+      "reason": "Mainly: Provides private debt and equity financing solutions for medium-sized companies (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.71
+    },
+    {
+      "id": "globant.com",
+      "name": "Globant",
+      "label": "partial",
+      "reason": "Mainly: AI-driven software development and IT services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.706
+    },
+    {
+      "id": "tietoevry.com",
+      "name": "Tietoevry",
+      "label": "partial",
+      "reason": "Mainly: Provides IT consulting, software development, and digital transformation services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.697
+    },
+    {
+      "id": "atos.net",
+      "name": "Atos",
+      "label": "partial",
+      "reason": "Mainly: Provides IT services and digital transformation solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.695
+    },
+    {
+      "id": "kortical.com",
+      "name": "Kortical",
+      "label": "partial",
+      "reason": "Mainly: Provides AI and machine learning solutions for data science and business applications (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.693
+    },
+    {
+      "id": "brightpay.ie",
+      "name": "BrightPay",
+      "label": "partial",
+      "reason": "Mainly: Provides payroll and HR software solutions for SMEs and professionals (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.687
+    },
+    {
+      "id": "infer.systems",
+      "name": "Infer Systems",
+      "label": "partial",
+      "reason": "Mainly: Provides AI and machine learning solutions and data engineering services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.677
+    }
+  ]
+}

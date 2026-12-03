@@ -1,0 +1,477 @@
+{
+  "query": "Renewable energy equipment manufacturers in Scandinavia",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that manufactures equipment for renewable energy sources.",
+    "unverifiable": [],
+    "countries": [
+      "dk",
+      "no",
+      "se"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 64,
+    "judged": 50,
+    "rechecked": 28,
+    "llm_requests": {
+      "fast": 51,
+      "think": 28
+    }
+  },
+  "results": [
+    {
+      "id": "Bioener",
+      "name": "Bioener",
+      "label": "match",
+      "reason": "Mainly: Biomass energy plant manufacturing (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.8
+    },
+    {
+      "id": "teunhulst.nl",
+      "name": "Logic-Energy",
+      "label": "match",
+      "reason": "Mainly: Small wind turbine manufacturing and renewable energy solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.782
+    },
+    {
+      "id": "homeenergy.se",
+      "name": "Home Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturer and distributor of renewable energy products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.779
+    },
+    {
+      "id": "alotta.no",
+      "name": "Alotta",
+      "label": "match",
+      "reason": "Mainly: Renewable energy solutions and semiconductor manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.778
+    },
+    {
+      "id": "liftra.com",
+      "name": "Liftra",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind energy equipment (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.777
+    },
+    {
+      "id": "ecopwr.se",
+      "name": "Ecopwr",
+      "label": "match",
+      "reason": "Mainly: Manufacturer and retailer of solar-powered and energy-efficient products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.777
+    },
+    {
+      "id": "cirkelenergi.dk",
+      "name": "CIRKEL Energi",
+      "label": "match",
+      "reason": "Mainly: Green energy solutions provider (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.775
+    },
+    {
+      "id": "BayWa r.e. Scandinavia",
+      "name": "BayWa r.e. Scandinavia",
+      "label": "match",
+      "reason": "Mainly: Manufactures and supplies hardware for renewable energy technologies (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.772
+    },
+    {
+      "id": "nextfabrication.com",
+      "name": "Next Fabrication",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of metal and composite parts for renewable energy systems (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.771
+    },
+    {
+      "id": "sunnytek.se",
+      "name": "Sunnytek",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of renewable energy equipment and related technologies (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.77
+    },
+    {
+      "id": "againity.com",
+      "name": "Againity",
+      "label": "match",
+      "reason": "Mainly: Manufacturing ORC turbines and BESS for renewable energy (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.767
+    },
+    {
+      "id": "sol-ind.com",
+      "name": "Sol Industries",
+      "label": "match",
+      "reason": "Mainly: Manufacturing micro wind turbines for renewable energy (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.766
+    },
+    {
+      "id": "krefter.no",
+      "name": "Krefter",
+      "label": "match",
+      "reason": "Mainly: Provides renewable energy solutions and operates data centers using renewable energy (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.765
+    },
+    {
+      "id": "betaflight.cn",
+      "name": "Aeolos Wind Turbine Company",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbines and generators for renewable energy (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.764
+    },
+    {
+      "id": "windspider.com",
+      "name": "WindSpider",
+      "label": "match",
+      "reason": "Mainly: Manufacturing lifting equipment for wind turbines (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.763
+    },
+    {
+      "id": "kraftkarenergi.no",
+      "name": "Kraftkar Energi",
+      "label": "match",
+      "reason": "Mainly: Manufacturer and provider of solar energy solutions (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.759
+    },
+    {
+      "id": "Rögle Vindkraftpark",
+      "name": "Rögle Vindkraftpark",
+      "label": "match",
+      "reason": "Mainly: Manufactures wind turbines and supplies solar energy equipment (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.759
+    },
+    {
+      "id": "norhybrid.com",
+      "name": "Norhybrid Renewables",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbines and hybrid renewable energy systems (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "International Wind Energy",
+      "name": "International Wind Energy",
+      "label": "match",
+      "reason": "Mainly: Renewable energy project marketing and investment services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "windainergy.com",
+      "name": "windainergy",
+      "label": "match",
+      "reason": "Mainly: Manufacturing small-scale wind turbines and AI-optimized wind power systems (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "magnoraasa.com",
+      "name": "Magnora",
+      "label": "match",
+      "reason": "Mainly: Renewable energy project development and semiconductor manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "fastnet.se",
+      "name": "Fastnet",
+      "label": "match",
+      "reason": "Mainly: Manufactures and supplies renewable energy equipment (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.755
+    },
+    {
+      "id": "vestas.com",
+      "name": "Vestas",
+      "label": "match",
+      "reason": "Mainly: Wind turbine manufacturing (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.753
+    },
+    {
+      "id": "climatico.dk",
+      "name": "Climatico",
+      "label": "match",
+      "reason": "Mainly: Manufactures and installs renewable energy equipment (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.751
+    },
+    {
+      "id": "teslaoceanturbine.com",
+      "name": "Tesla Ocean Turbine",
+      "label": "match",
+      "reason": "Mainly: Manufacturing tidal energy turbines and systems (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.75
+    },
+    {
+      "id": "vasol.se",
+      "name": "VASOL TECH",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of solar power and energy storage systems (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.749
+    },
+    {
+      "id": "EWP Windtower Production",
+      "name": "EWP Windtower Production",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of wind turbine towers and related steel structures (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.747
+    },
+    {
+      "id": "sowinpower.no",
+      "name": "Sowin Power",
+      "label": "match",
+      "reason": "Mainly: Manufacturing and retailing of residential clean energy power stations (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.745
+    },
+    {
+      "id": "texonsystems.com",
+      "name": "Texon",
+      "label": "match",
+      "reason": "Mainly: Provides solar energy solutions and related energy storage and wind power systems (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.745
+    },
+    {
+      "id": "folksol.se",
+      "name": "Folksol",
+      "label": "match",
+      "reason": "Mainly: Manufacturer and retailer of solar energy products and systems (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.744
+    },
+    {
+      "id": "vivstavarvsvagen.se",
+      "name": "BRF Vivstavarvsvägen",
+      "label": "match",
+      "reason": "Mainly: Solar panel manufacturing and installation (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.744
+    },
+    {
+      "id": "davidnyren.se",
+      "name": "David Nyren",
+      "label": "match",
+      "reason": "Mainly: Solar panel manufacturing and renewable energy services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.744
+    },
+    {
+      "id": "vindparken.se",
+      "name": "Erikshester Vindpark",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbines and renewable energy solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.743
+    },
+    {
+      "id": "sveno.no",
+      "name": "SVENO",
+      "label": "match",
+      "reason": "Mainly: Provides sustainable rock fastening and foundation solutions for wind turbines (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.739
+    },
+    {
+      "id": "Envision Energy Denmark",
+      "name": "Envision Energy Denmark",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbine components and systems (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.739
+    },
+    {
+      "id": "MantaWind",
+      "name": "MantaWind",
+      "label": "match",
+      "reason": "Mainly: Manufacturing vertical axis floating wind turbines and renewable energy solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.737
+    },
+    {
+      "id": "effecta.se",
+      "name": "Effecta Energy Solutions",
+      "label": "match",
+      "reason": "Mainly: Manufactures and installs renewable energy and heating equipment (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.736
+    },
+    {
+      "id": "fredolsen1848.com",
+      "name": "Fred. Olsen 1848",
+      "label": "match",
+      "reason": "Mainly: Manufacturing and developing floating wind turbine foundations and renewable energy technologies (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.736
+    },
+    {
+      "id": "wavedragon.com",
+      "name": "Wave Dragon",
+      "label": "match",
+      "reason": "Mainly: Manufactures wind and wave energy turbines and offshore power plant systems (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.735
+    },
+    {
+      "id": "thybsydhavnmolle-2.dk",
+      "name": "Thyborøn Sydhavn 2 | Vestas-mølle",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbines (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.735
+    },
+    {
+      "id": "norwinenergy.com",
+      "name": "Norwin Energy",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbines and related technologies (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.735
+    },
+    {
+      "id": "ENERCON",
+      "name": "ENERCON",
+      "label": "match",
+      "reason": "Mainly: Wind energy equipment manufacturing and related services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.734
+    },
+    {
+      "id": "IKM InWind",
+      "name": "IKM InWind",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of renewable energy semiconductors and provider of maintenance and inspection services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.733
+    },
+    {
+      "id": "sembakken.dk",
+      "name": "Sembakken",
+      "label": "match",
+      "reason": "Mainly: Manufactures and installs solar energy systems (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.732
+    },
+    {
+      "id": "ventumdynamics.com",
+      "name": "Ventum Dynamics",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbines and sustainable energy equipment (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.731
+    },
+    {
+      "id": "Verta",
+      "name": "Verta",
+      "label": "match",
+      "reason": "Mainly: Small-scale wind turbine manufacturing for renewable energy generation (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.731
+    },
+    {
+      "id": "pellbin.se",
+      "name": "Pellbin Turbine",
+      "label": "match",
+      "reason": "Mainly: Manufactures turbines for ocean and tidal energy (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.73
+    },
+    {
+      "id": "DEIF Wind Power Technology",
+      "name": "DEIF Wind Power Technology",
+      "label": "match",
+      "reason": "Mainly: Manufacturing wind turbine control systems and components (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.73
+    },
+    {
+      "id": "Enercon",
+      "name": "Enercon",
+      "label": "match",
+      "reason": "Mainly: Wind turbine manufacturing (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.729
+    },
+    {
+      "id": "bluetecvest.no",
+      "name": "BlueTec Vest",
+      "label": "match",
+      "reason": "Mainly: Manufactures and installs solar energy systems (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.729
+    }
+  ]
+}

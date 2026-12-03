@@ -1,0 +1,476 @@
+{
+  "query": "Clean energy startups founded after 2018 with fewer than 200 employees",
+  "spec": {
+    "numeric": [
+      {
+        "field": "year_founded",
+        "op": ">",
+        "value": 2018.0,
+        "quote": "founded after 2018"
+      },
+      {
+        "field": "employee_count",
+        "op": "<",
+        "value": 200.0,
+        "quote": "fewer than 200 employees"
+      }
+    ],
+    "is_public": null,
+    "role": "A company that develops and commercializes clean energy technologies and solutions.",
+    "unverifiable": [],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 223,
+    "judged": 50,
+    "rechecked": 22,
+    "llm_requests": {
+      "fast": 51,
+      "think": 22
+    }
+  },
+  "results": [
+    {
+      "id": "krefter.no",
+      "name": "Krefter",
+      "label": "match",
+      "reason": "Mainly: Develops and operates renewable energy solutions and power-intensive industrial technologies (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.763
+    },
+    {
+      "id": "styri.eu",
+      "name": "Styri",
+      "label": "match",
+      "reason": "Mainly: Clean energy technology development and consulting (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.742
+    },
+    {
+      "id": "nextgen-energy.eu",
+      "name": "NextGEN Energy",
+      "label": "match",
+      "reason": "Mainly: Energy storage system development and commercialization (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.736
+    },
+    {
+      "id": "utilifyapp.com",
+      "name": "Utilify",
+      "label": "match",
+      "reason": "Mainly: Energy data analysis and consulting through IoT solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.733
+    },
+    {
+      "id": "asvata.com",
+      "name": "Asvata",
+      "label": "match",
+      "reason": "Mainly: Climate project consulting and carbon offset solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.731
+    },
+    {
+      "id": "solidedgesolution.com",
+      "name": "SolidEdge Solution",
+      "label": "match",
+      "reason": "Mainly: Develops and manufactures solid-state lithium battery materials and components (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.728
+    },
+    {
+      "id": "voltacapital.it",
+      "name": "Volta Capital",
+      "label": "match",
+      "reason": "Mainly: Renewable energy project consulting and development (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.726
+    },
+    {
+      "id": "alotta.no",
+      "name": "Alotta",
+      "label": "match",
+      "reason": "Mainly: Renewable energy solutions and semiconductor manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.725
+    },
+    {
+      "id": "valfryx.com",
+      "name": "ValfryX",
+      "label": "match",
+      "reason": "Mainly: Renewable energy production and energy management solutions for businesses (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.723
+    },
+    {
+      "id": "norhybrid.com",
+      "name": "Norhybrid Renewables",
+      "label": "match",
+      "reason": "Mainly: Develops and manufactures renewable energy technologies (wind turbines, hybrid systems, energy storage) (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.72
+    },
+    {
+      "id": "windspider.com",
+      "name": "WindSpider",
+      "label": "match",
+      "reason": "Mainly: Provides lifting solutions for wind turbine installation and maintenance (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.72
+    },
+    {
+      "id": "globaltechsolve.com",
+      "name": "GT Solve",
+      "label": "match",
+      "reason": "Mainly: Electric vehicle component manufacturing and sustainable mobility solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.719
+    },
+    {
+      "id": "fredolsen1848.com",
+      "name": "Fred. Olsen 1848",
+      "label": "match",
+      "reason": "Mainly: Develops and commercializes floating solar and wind technologies (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.709
+    },
+    {
+      "id": "nextfabrication.com",
+      "name": "Next Fabrication",
+      "label": "match",
+      "reason": "Mainly: Manufacturing renewable energy components (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.708
+    },
+    {
+      "id": "rjetech.com",
+      "name": "RJETech",
+      "label": "match",
+      "reason": "Mainly: Lithium battery and energy storage solutions (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.706
+    },
+    {
+      "id": "nuvvon.com",
+      "name": "Nuvvon",
+      "label": "match",
+      "reason": "Mainly: Develops and commercializes solid-state lithium metal batteries (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.703
+    },
+    {
+      "id": "sidewind.is",
+      "name": "SideWind",
+      "label": "match",
+      "reason": "Mainly: Vertical axis wind turbine manufacturing and renewable energy solutions for maritime and land-based applications (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.702
+    },
+    {
+      "id": "mitrachem.com",
+      "name": "Mitra Chem",
+      "label": "match",
+      "reason": "Mainly: Develops and manufactures lithium-ion battery materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.701
+    },
+    {
+      "id": "worldwidewind.no",
+      "name": "World Wide Wind",
+      "label": "match",
+      "reason": "Mainly: Develops and deploys offshore floating wind turbines (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.696
+    },
+    {
+      "id": "homeenergy.se",
+      "name": "Home Energy",
+      "label": "partial",
+      "reason": "Mainly: Renewable energy product manufacturing and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded",
+        "employee_count"
+      ],
+      "similarity": 0.759
+    },
+    {
+      "id": "teunhulst.nl",
+      "name": "Logic-Energy",
+      "label": "partial",
+      "reason": "Mainly: Small wind turbine manufacturing and renewable energy solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded",
+        "employee_count"
+      ],
+      "similarity": 0.757
+    },
+    {
+      "id": "teslaoceanturbine.com",
+      "name": "Tesla Ocean Turbine",
+      "label": "partial",
+      "reason": "Mainly: Develops and deploys tidal energy systems for renewable energy solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded",
+        "employee_count"
+      ],
+      "similarity": 0.746
+    },
+    {
+      "id": "energy-technik.com",
+      "name": "Energy-Technik",
+      "label": "partial",
+      "reason": "Mainly: Provides engineering and consulting services for power systems and industrial automation (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.743
+    },
+    {
+      "id": "Siemens Energy",
+      "name": "Siemens Energy",
+      "label": "partial",
+      "reason": "Mainly: Manufacturing and supplying energy equipment for renewable and industrial power solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded",
+        "employee_count"
+      ],
+      "similarity": 0.743
+    },
+    {
+      "id": "kraftkarenergi.no",
+      "name": "Kraftkar Energi",
+      "label": "partial",
+      "reason": "Mainly: Renewable energy solutions with a focus on solar energy products and services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded",
+        "employee_count"
+      ],
+      "similarity": 0.742
+    },
+    {
+      "id": "yesilbirgelecek.com",
+      "name": "Yeşil Bir Gelecek",
+      "label": "partial",
+      "reason": "Mainly: Environmental consulting and sustainability technology solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.739
+    },
+    {
+      "id": "lionteam.com.cn",
+      "name": "Blue New Energy Technology",
+      "label": "partial",
+      "reason": "Mainly: Manufacturer of lithium-ion battery materials (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.737
+    },
+    {
+      "id": "sunnytek.se",
+      "name": "Sunnytek",
+      "label": "partial",
+      "reason": "Mainly: Develops and commercializes clean energy technologies and solutions (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded",
+        "employee_count"
+      ],
+      "similarity": 0.737
+    },
+    {
+      "id": "sol-ind.com",
+      "name": "Sol Industries",
+      "label": "partial",
+      "reason": "Mainly: Develops and manufactures micro wind turbines for renewable energy (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded",
+        "employee_count"
+      ],
+      "similarity": 0.734
+    },
+    {
+      "id": "vasol.se",
+      "name": "VASOL TECH",
+      "label": "partial",
+      "reason": "Mainly: Provides solar power and energy storage solutions for remote and crisis-affected areas (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "year_founded"
+      ],
+      "similarity": 0.733
+    },
+    {
+      "id": "byggestyr.dk",
+      "name": "Energi og Byggestyring",
+      "label": "partial",
+      "reason": "Mainly: Sustainable construction project management and environmental consulting (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.729
+    },
+    {
+      "id": "Indonesia BTR New Energy Material",
+      "name": "Indonesia BTR New Energy Material",
+      "label": "partial",
+      "reason": "Mainly: Lithium-ion battery and nano carbon material manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.729
+    },
+    {
+      "id": "ecoviso.fr",
+      "name": "Ecoviso",
+      "label": "partial",
+      "reason": "Mainly: Consulting for sustainable development and eco-responsible solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.722
+    },
+    {
+      "id": "hunanyide.com",
+      "name": "Yide New Energy",
+      "label": "partial",
+      "reason": "Mainly: Lithium-ion battery anode material manufacturing and research (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.721
+    },
+    {
+      "id": "ecoexpert.green",
+      "name": "EcoExpert Green Consulting",
+      "label": "partial",
+      "reason": "Mainly: ESG consulting and sustainability solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.72
+    },
+    {
+      "id": "visusta.ch",
+      "name": "visusta",
+      "label": "partial",
+      "reason": "Mainly: Sustainability consulting and energy efficiency services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.72
+    },
+    {
+      "id": "scusne.com",
+      "name": "Wanbang New Energy",
+      "label": "partial",
+      "reason": "Mainly: Solid-state battery and energy material manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.72
+    },
+    {
+      "id": "Verta",
+      "name": "Verta",
+      "label": "partial",
+      "reason": "Mainly: Small-scale wind turbine manufacturing and clean energy technology development (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.719
+    },
+    {
+      "id": "terragreen-solutions.com",
+      "name": "TerraGreen",
+      "label": "partial",
+      "reason": "Mainly: Environmental project management and biodiversity solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.715
+    },
+    {
+      "id": "brightlnk.com",
+      "name": "BrightLNK",
+      "label": "partial",
+      "reason": "Mainly: Supplier management and product development services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.713
+    },
+    {
+      "id": "csicompass.co.uk",
+      "name": "CSI Compass",
+      "label": "partial",
+      "reason": "Mainly: Provides engineering services for construction and residential projects (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.712
+    },
+    {
+      "id": "ma-engineering.ch",
+      "name": "MA-Engineering",
+      "label": "partial",
+      "reason": "Mainly: Sustainable construction engineering and consulting (secondary, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.711
+    },
+    {
+      "id": "ecea.com.br",
+      "name": "ECÉA",
+      "label": "partial",
+      "reason": "Mainly: Environmental consulting and engineering services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.708
+    },
+    {
+      "id": "planethon.io",
+      "name": "Planethon",
+      "label": "partial",
+      "reason": "Mainly: Sustainability consulting and foresight services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.702
+    },
+    {
+      "id": "agiretude.fr",
+      "name": "Agir&Tude",
+      "label": "partial",
+      "reason": "Mainly: Engineering consulting and product development services (secondary, from secondary_naics)",
+      "field": "secondary_naics",
+      "missing": [],
+      "similarity": 0.695
+    }
+  ]
+}

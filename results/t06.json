@@ -1,0 +1,160 @@
+{
+  "query": "Companies that could supply car parts for a D2C brand.",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that supplies car parts to a direct-to-consumer (D2C) brand.",
+    "unverifiable": [
+      "could supply"
+    ],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 457,
+    "judged": 50,
+    "rechecked": 3,
+    "llm_requests": {
+      "fast": 51,
+      "think": 3
+    }
+  },
+  "results": [
+    {
+      "id": "dacia.ro",
+      "name": "Dacia",
+      "label": "match",
+      "reason": "Mainly: Automotive manufacturing and vehicle distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.757
+    },
+    {
+      "id": "globaltechsolve.com",
+      "name": "GT Solve",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of high-precision components and subassemblies for electric vehicles and industrial platforms (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.701
+    },
+    {
+      "id": "ReFire_ev",
+      "name": "ReFire_ev",
+      "label": "match",
+      "reason": "Mainly: EV battery and charging infrastructure manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.699
+    },
+    {
+      "id": "nascentmaterials.com",
+      "name": "Nascent Materials",
+      "label": "match",
+      "reason": "Mainly: Manufacturer of lithium-ion battery cathode materials (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.683
+    },
+    {
+      "id": "dongdaochina.cn",
+      "name": "Dongdao New Energy",
+      "label": "match",
+      "reason": "Mainly: Lithium-ion battery material manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.682
+    },
+    {
+      "id": "valtec.nl",
+      "name": "Valtec",
+      "label": "match",
+      "reason": "Mainly: Industrial and automotive lubricants and related products distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.677
+    },
+    {
+      "id": "scusne.com",
+      "name": "Wanbang New Energy",
+      "label": "match",
+      "reason": "Mainly: Solid-state battery and energy material manufacturing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.674
+    },
+    {
+      "id": "altmin.in",
+      "name": "Altmin",
+      "label": "match",
+      "reason": "Mainly: Battery materials and cell engineering for lithium-ion batteries and electric vehicles (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.667
+    },
+    {
+      "id": "RJETech",
+      "name": "RJETech",
+      "label": "partial",
+      "reason": "Mainly: Energy storage product manufacturing (generic, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.674
+    },
+    {
+      "id": "homedepot.com",
+      "name": "The Home Depot",
+      "label": "partial",
+      "reason": "Mainly: Home improvement retail and services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.673
+    },
+    {
+      "id": "Vetipak",
+      "name": "Vetipak",
+      "label": "partial",
+      "reason": "Mainly: Packaging and container manufacturing for consumer goods (generic, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.67
+    },
+    {
+      "id": "csicompass.co.uk",
+      "name": "CSI Compass",
+      "label": "partial",
+      "reason": "Mainly: MEP Engineering Services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.667
+    },
+    {
+      "id": "silverspurcorp.com",
+      "name": "Silver Spur",
+      "label": "partial",
+      "reason": "Mainly: Packaging manufacturing and distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.666
+    },
+    {
+      "id": "yijiepackaging.en.alibaba.com",
+      "name": "Yijie Packaging",
+      "label": "partial",
+      "reason": "Mainly: Packaging solutions for consumer goods, cosmetics, and personal care (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.664
+    },
+    {
+      "id": "crystalintl.com",
+      "name": "Crystal International",
+      "label": "partial",
+      "reason": "Mainly: Custom packaging manufacturer for cosmetics and personal care (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.663
+    }
+  ]
+}

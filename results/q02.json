@@ -1,0 +1,219 @@
+{
+  "query": "Public software companies with more than 1,000 employees.",
+  "spec": {
+    "numeric": [
+      {
+        "field": "employee_count",
+        "op": ">",
+        "value": 1000.0,
+        "quote": "more than 1,000 employees"
+      }
+    ],
+    "is_public": true,
+    "role": "A company that develops and provides software solutions to businesses and individuals.",
+    "unverifiable": [],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 36,
+    "judged": 36,
+    "rechecked": 12,
+    "llm_requests": {
+      "fast": 37,
+      "think": 12
+    }
+  },
+  "results": [
+    {
+      "id": "globant.com",
+      "name": "Globant",
+      "label": "match",
+      "reason": "Mainly: AI-driven software development and IT services (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.756
+    },
+    {
+      "id": "epam.com",
+      "name": "EPAM",
+      "label": "match",
+      "reason": "Mainly: Software engineering and digital solutions development (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.75
+    },
+    {
+      "id": "cgi.com",
+      "name": "CGI",
+      "label": "match",
+      "reason": "Mainly: Information technology consulting and software development (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.75
+    },
+    {
+      "id": "atos.net",
+      "name": "Atos",
+      "label": "match",
+      "reason": "Mainly: Provides IT services and digital transformation solutions, including software development and cloud infrastructure. (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.749
+    },
+    {
+      "id": "genpact.com",
+      "name": "Genpact",
+      "label": "match",
+      "reason": "Mainly: Provides IT services, consulting, and outsourcing with a focus on digital technology and automation solutions. (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.741
+    },
+    {
+      "id": "asgn.com",
+      "name": "ASGN",
+      "label": "match",
+      "reason": "Mainly: Provides enterprise software solutions and IT services (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.741
+    },
+    {
+      "id": "mphasis.com",
+      "name": "Mphasis",
+      "label": "match",
+      "reason": "Mainly: Provides software and IT services for digital transformation and technology solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.735
+    },
+    {
+      "id": "tcs.com",
+      "name": "Tata Consultancy Services",
+      "label": "match",
+      "reason": "Mainly: Software development and IT consulting services (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.728
+    },
+    {
+      "id": "fujitsu.com",
+      "name": "Fujitsu",
+      "label": "match",
+      "reason": "Mainly: Provides IT services and software solutions for digital transformation and business operations. (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.715
+    },
+    {
+      "id": "tietoevry.com",
+      "name": "Tietoevry",
+      "label": "match",
+      "reason": "Mainly: Software development and IT consulting services (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.71
+    },
+    {
+      "id": "nttdata.com",
+      "name": "NTT DATA",
+      "label": "match",
+      "reason": "Mainly: IT consulting and services with software solutions (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.708
+    },
+    {
+      "id": "hcltech.com",
+      "name": "DWS Group",
+      "label": "partial",
+      "reason": "Mainly: IT and business consulting services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.749
+    },
+    {
+      "id": "caci.com",
+      "name": "CACI",
+      "label": "partial",
+      "reason": "Mainly: Provides professional services and IT solutions for national security, government, and private sector clients (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.746
+    },
+    {
+      "id": "boozallen.com",
+      "name": "Booz Allen",
+      "label": "partial",
+      "reason": "Mainly: Provides consulting and technology services to government and enterprise clients (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.744
+    },
+    {
+      "id": "concentrix.com",
+      "name": "Concentrix",
+      "label": "partial",
+      "reason": "Mainly: Provides enterprise technology solutions and business process outsourcing (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.744
+    },
+    {
+      "id": "wipro.com",
+      "name": "Wipro",
+      "label": "partial",
+      "reason": "Mainly: Information technology and business process services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.742
+    },
+    {
+      "id": "capgemini.com",
+      "name": "Capgemini",
+      "label": "partial",
+      "reason": "Mainly: IT consulting and systems design (secondary, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.74
+    },
+    {
+      "id": "leidos.com",
+      "name": "Leidos",
+      "label": "partial",
+      "reason": "Mainly: Provides IT services and systems integration (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.717
+    },
+    {
+      "id": "telefonica.com",
+      "name": "Telefónica Venture Builder",
+      "label": "partial",
+      "reason": "Mainly: Digital innovation and startup support (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.711
+    },
+    {
+      "id": "fluor.com",
+      "name": "Fluor",
+      "label": "partial",
+      "reason": "Mainly: Engineering, procurement, and construction services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.692
+    },
+    {
+      "id": "emcorgroup.com",
+      "name": "EMCOR Group",
+      "label": "partial",
+      "reason": "Mainly: Provides construction and facility services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.683
+    }
+  ]
+}

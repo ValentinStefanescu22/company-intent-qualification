@@ -1,0 +1,262 @@
+{
+  "query": "Companies with a generally-loved CEO and above 10,000 employees in the US.",
+  "spec": {
+    "numeric": [
+      {
+        "field": "employee_count",
+        "op": ">",
+        "value": 10000.0,
+        "quote": "above 10,000 employees"
+      }
+    ],
+    "is_public": null,
+    "role": "A company that operates with a CEO who is generally loved by employees and the public.",
+    "unverifiable": [
+      "a generally-loved CEO"
+    ],
+    "countries": [
+      "us"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 45,
+    "judged": 45,
+    "rechecked": 5,
+    "llm_requests": {
+      "fast": 46,
+      "think": 5
+    }
+  },
+  "results": [
+    {
+      "id": "walmart.com",
+      "name": "Walmart",
+      "label": "match",
+      "reason": "Mainly: Retail and consumer goods distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.596
+    },
+    {
+      "id": "quantaservices.com",
+      "name": "Quanta Services",
+      "label": "match",
+      "reason": "Mainly: Infrastructure construction and engineering services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.581
+    },
+    {
+      "id": "homedepot.com",
+      "name": "The Home Depot",
+      "label": "match",
+      "reason": "Mainly: Home improvement retail and services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.576
+    },
+    {
+      "id": "coopsleepgoods.com",
+      "name": "Coop Sleep Goods",
+      "label": "match",
+      "reason": "Mainly: Sleep product manufacturing and retail (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.571
+    },
+    {
+      "id": "skanska.com",
+      "name": "Skanska",
+      "label": "match",
+      "reason": "Mainly: Construction and development services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.562
+    },
+    {
+      "id": "toysrus.com",
+      "name": "Toys\"R\"Us",
+      "label": "match",
+      "reason": "Mainly: Retail of toys and children's products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.55
+    },
+    {
+      "id": "kiewit.com",
+      "name": "Kiewit",
+      "label": "match",
+      "reason": "Mainly: Construction and engineering services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.542
+    },
+    {
+      "id": "boozallen.com",
+      "name": "Booz Allen",
+      "label": "partial",
+      "reason": "Mainly: Management and technology consulting (secondary, from business_model)",
+      "field": "business_model",
+      "missing": [],
+      "similarity": 0.628
+    },
+    {
+      "id": "mphasis.com",
+      "name": "Mphasis",
+      "label": "partial",
+      "reason": "Mainly: Information technology services and consulting (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.609
+    },
+    {
+      "id": "avery.com",
+      "name": "Avery",
+      "label": "partial",
+      "reason": "Mainly: Office supply manufacturing and distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.609
+    },
+    {
+      "id": "asgn.com",
+      "name": "ASGN",
+      "label": "partial",
+      "reason": "Mainly: IT consulting and professional staffing services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.609
+    },
+    {
+      "id": "concentrix.com",
+      "name": "Concentrix",
+      "label": "partial",
+      "reason": "Mainly: Technology and services company providing enterprise solutions and outsourcing (secondary, from business_model)",
+      "field": "business_model",
+      "missing": [],
+      "similarity": 0.602
+    },
+    {
+      "id": "genpact.com",
+      "name": "Genpact",
+      "label": "partial",
+      "reason": "Mainly: Business process outsourcing and technology consulting (secondary, from business_model)",
+      "field": "business_model",
+      "missing": [],
+      "similarity": 0.601
+    },
+    {
+      "id": "fluor.com",
+      "name": "Fluor",
+      "label": "partial",
+      "reason": "Mainly: Engineering, construction, and project management services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.596
+    },
+    {
+      "id": "emcorgroup.com",
+      "name": "EMCOR Group",
+      "label": "partial",
+      "reason": "Mainly: Construction and infrastructure services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.58
+    },
+    {
+      "id": "cascadiapacific.com",
+      "name": "Cascadia Pacific",
+      "label": "partial",
+      "reason": "Mainly: AI consulting and research services (secondary, from business_model)",
+      "field": "business_model",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.579
+    },
+    {
+      "id": "leidos.com",
+      "name": "Leidos",
+      "label": "partial",
+      "reason": "Mainly: Systems integrator and IT services provider (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.574
+    },
+    {
+      "id": "flextribe.co",
+      "name": "Flextribe",
+      "label": "partial",
+      "reason": "Mainly: Eco-friendly packaging solutions for fragile and premium goods (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.572
+    },
+    {
+      "id": "ripleydecisionadvantage.net",
+      "name": "Ripley Decision Advantage",
+      "label": "partial",
+      "reason": "Mainly: AI/ML consulting and workflow optimization services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.571
+    },
+    {
+      "id": "harborfreight.com",
+      "name": "Harbor Freight",
+      "label": "partial",
+      "reason": "Mainly: Retail and e-commerce of tools and equipment (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.567
+    },
+    {
+      "id": "focuscivil.com",
+      "name": "Focus Civil Construction Group",
+      "label": "partial",
+      "reason": "Mainly: Construction services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.565
+    },
+    {
+      "id": "bechtel.com",
+      "name": "Bechtel",
+      "label": "partial",
+      "reason": "Mainly: Engineering, procurement, and construction services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.554
+    },
+    {
+      "id": "chenmoney.com",
+      "name": "Chen Qian",
+      "label": "partial",
+      "reason": "Mainly: Machine Learning Engineering and Deep Learning Services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.548
+    },
+    {
+      "id": "TensorFlow JVM Special Interest Group",
+      "name": "TensorFlow JVM Special Interest Group",
+      "label": "partial",
+      "reason": "Mainly: Machine learning software tools for enterprise developers (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [
+        "employee_count"
+      ],
+      "similarity": 0.527
+    }
+  ]
+}

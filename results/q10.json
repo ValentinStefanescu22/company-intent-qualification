@@ -1,0 +1,124 @@
+{
+  "query": "E-commerce companies using Shopify or similar platforms",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that operates an e-commerce business using Shopify or similar platforms.",
+    "unverifiable": [
+      "using Shopify or similar platforms"
+    ],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 457,
+    "judged": 50,
+    "rechecked": 2,
+    "llm_requests": {
+      "fast": 51,
+      "think": 2
+    }
+  },
+  "results": [
+    {
+      "id": "walmart.com",
+      "name": "Walmart",
+      "label": "match",
+      "reason": "Mainly: Retail and e-commerce (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.706
+    },
+    {
+      "id": "homedepot.com",
+      "name": "The Home Depot",
+      "label": "match",
+      "reason": "Mainly: Home improvement retail and services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.703
+    },
+    {
+      "id": "forever21.com",
+      "name": "Forever 21",
+      "label": "match",
+      "reason": "Mainly: Online fashion retail (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.695
+    },
+    {
+      "id": "hm.com",
+      "name": "H&M Home",
+      "label": "match",
+      "reason": "Mainly: Retail of home goods and clothing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.693
+    },
+    {
+      "id": "aoteanz.com",
+      "name": "Aotea Wellness",
+      "label": "match",
+      "reason": "Mainly: Retail and distribution of natural wellness products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.678
+    },
+    {
+      "id": "coles.com.au",
+      "name": "Coles",
+      "label": "partial",
+      "reason": "Mainly: Supermarket and retail operations (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.705
+    },
+    {
+      "id": "decathlon.it",
+      "name": "Decathlon",
+      "label": "partial",
+      "reason": "Mainly: Sports equipment and apparel retail (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.696
+    },
+    {
+      "id": "aromas.com.au",
+      "name": "Aromas Coffee Roasters",
+      "label": "partial",
+      "reason": "Mainly: Coffee and tea wholesaling and retail (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.689
+    },
+    {
+      "id": "fermentingandco.fr",
+      "name": "Fermenting & Co",
+      "label": "partial",
+      "reason": "Mainly: Artisanal fermented beverage production and direct-to-consumer sales (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.682
+    },
+    {
+      "id": "dell.com",
+      "name": "Dell Technologies",
+      "label": "partial",
+      "reason": "Mainly: Technology product manufacturing and IT services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.679
+    },
+    {
+      "id": "lululemon.com",
+      "name": "Lululemon",
+      "label": "partial",
+      "reason": "Mainly: Retailer of athletic apparel and lifestyle products (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.679
+    }
+  ]
+}

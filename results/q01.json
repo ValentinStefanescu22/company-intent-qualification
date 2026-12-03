@@ -1,0 +1,142 @@
+{
+  "query": "Logistic companies in Romania",
+  "spec": {
+    "numeric": [],
+    "is_public": null,
+    "role": "A company that provides logistics services for the transportation and storage of goods.",
+    "unverifiable": [],
+    "countries": [
+      "ro"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 26,
+    "judged": 26,
+    "rechecked": 1,
+    "llm_requests": {
+      "fast": 27,
+      "think": 1
+    }
+  },
+  "results": [
+    {
+      "id": "still.ro",
+      "name": "STILL",
+      "label": "match",
+      "reason": "Mainly: Provides intralogistics equipment and systems for material handling and warehouse operations (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.731
+    },
+    {
+      "id": "vt-i.eu",
+      "name": "Valbur",
+      "label": "match",
+      "reason": "Mainly: Logistics management and trade facilitation for industrial and commodity goods (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.718
+    },
+    {
+      "id": "brasov-industrialportfolio.ro",
+      "name": "Brasov Industrial Portfolio",
+      "label": "match",
+      "reason": "Mainly: Provides high-tech logistics and warehousing solutions (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.705
+    },
+    {
+      "id": "portofconstantza.com",
+      "name": "Portul Constanta",
+      "label": "match",
+      "reason": "Mainly: Provides maritime and port logistics services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.691
+    },
+    {
+      "id": "posta-romana.ro",
+      "name": "Poșta Română",
+      "label": "match",
+      "reason": "Mainly: Provides postal and logistics services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.655
+    },
+    {
+      "id": "oscars.ro",
+      "name": "OSCAR",
+      "label": "partial",
+      "reason": "Mainly: Provides fuel and energy distribution services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.721
+    },
+    {
+      "id": "metro.ro",
+      "name": "METRO România",
+      "label": "partial",
+      "reason": "Mainly: Wholesale distributor of food and non-food products (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.692
+    },
+    {
+      "id": "mercedes-benz-trucks-mbb.ro",
+      "name": "Mercedes-Benz Trucks & Buses Romania",
+      "label": "partial",
+      "reason": "Mainly: Provides automotive sales, service, and maintenance for trucks and buses (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.685
+    },
+    {
+      "id": "valtec.nl",
+      "name": "Valtec",
+      "label": "partial",
+      "reason": "Mainly: Distribution of industrial and automotive lubricants and related products (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.671
+    },
+    {
+      "id": "fildas.ro",
+      "name": "Fildas Trading",
+      "label": "partial",
+      "reason": "Mainly: Pharmaceutical and healthcare product distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.667
+    },
+    {
+      "id": "cfr.ro",
+      "name": "Compania Națională de Căi Ferate CFR",
+      "label": "partial",
+      "reason": "Mainly: Provides railway infrastructure management and freight rail transport services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.657
+    },
+    {
+      "id": "cbre.ro",
+      "name": "CBRE Romania",
+      "label": "partial",
+      "reason": "Mainly: Provides commercial real estate services and solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.657
+    },
+    {
+      "id": "aquacenter.ro",
+      "name": "AQUA CENTER",
+      "label": "partial",
+      "reason": "Mainly: Manufacturing and exporting composite and PVC pipes and fittings (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.647
+    }
+  ]
+}

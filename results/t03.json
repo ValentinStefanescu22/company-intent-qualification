@@ -1,0 +1,291 @@
+{
+  "query": "Only B2C companies with at least 1B revenue.",
+  "spec": {
+    "numeric": [
+      {
+        "field": "revenue",
+        "op": ">=",
+        "value": 1000000000.0,
+        "quote": "at least 1B revenue"
+      }
+    ],
+    "is_public": null,
+    "role": "A company that provides products or services directly to consumers.",
+    "unverifiable": [],
+    "countries": [],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 193,
+    "judged": 50,
+    "rechecked": 1,
+    "llm_requests": {
+      "fast": 51,
+      "think": 1
+    }
+  },
+  "results": [
+    {
+      "id": "unilever.ro",
+      "name": "Unilever",
+      "label": "match",
+      "reason": "Mainly: Consumer goods distribution and retail (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.745
+    },
+    {
+      "id": "coles.com.au",
+      "name": "Coles",
+      "label": "match",
+      "reason": "Mainly: Retail grocery and consumer goods sales (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.734
+    },
+    {
+      "id": "dior.com",
+      "name": "Dior",
+      "label": "match",
+      "reason": "Mainly: Luxury fashion and beauty products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.732
+    },
+    {
+      "id": "homedepot.com",
+      "name": "The Home Depot",
+      "label": "match",
+      "reason": "Mainly: Home improvement retail and services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.722
+    },
+    {
+      "id": "gillette.com",
+      "name": "Gillette",
+      "label": "match",
+      "reason": "Mainly: Manufacturing and selling men's grooming products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.715
+    },
+    {
+      "id": "nothingnowhere.net",
+      "name": "nothing,nowhere",
+      "label": "match",
+      "reason": "Mainly: Music content and merchandise distribution to consumers (core, from core_offerings, rechecked)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.713
+    },
+    {
+      "id": "walmart.com",
+      "name": "Walmart",
+      "label": "match",
+      "reason": "Mainly: Retail (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.711
+    },
+    {
+      "id": "decathlon.it",
+      "name": "Decathlon",
+      "label": "match",
+      "reason": "Mainly: Sports equipment and apparel retail (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.705
+    },
+    {
+      "id": "forever21.com",
+      "name": "Forever 21",
+      "label": "match",
+      "reason": "Mainly: Fast-fashion apparel and accessories retail (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.701
+    },
+    {
+      "id": "drinkarizona.com",
+      "name": "DrinkAriZona",
+      "label": "match",
+      "reason": "Mainly: Beverage manufacturing and distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.701
+    },
+    {
+      "id": "decathlon.com",
+      "name": "Decathlon",
+      "label": "match",
+      "reason": "Mainly: Retail of sporting goods and apparel (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.699
+    },
+    {
+      "id": "hm.com",
+      "name": "H&M Home",
+      "label": "match",
+      "reason": "Mainly: Retail of home goods and clothing (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.699
+    },
+    {
+      "id": "lululemon.com",
+      "name": "Lululemon",
+      "label": "match",
+      "reason": "Mainly: Retail of performance apparel and footwear for consumers (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.698
+    },
+    {
+      "id": "nespresso.com",
+      "name": "Nespresso",
+      "label": "match",
+      "reason": "Mainly: Coffee capsule and machine manufacturing/distribution (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.695
+    },
+    {
+      "id": "aoteanz.com",
+      "name": "Aotea Wellness",
+      "label": "match",
+      "reason": "Mainly: Retail and distribution of natural wellness products (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.691
+    },
+    {
+      "id": "nestlehealthscience.com",
+      "name": "Nestlé Health Science",
+      "label": "partial",
+      "reason": "Mainly: Provides health and nutrition solutions for healthcare professionals and patients (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.722
+    },
+    {
+      "id": "davincigourmet.com",
+      "name": "DaVinci Gourmet",
+      "label": "partial",
+      "reason": "Mainly: Beverage manufacturing and distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.718
+    },
+    {
+      "id": "avery.com",
+      "name": "Avery",
+      "label": "partial",
+      "reason": "Mainly: Provides office supplies and labeling solutions (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.71
+    },
+    {
+      "id": "hy-vee.com",
+      "name": "Hy-Vee",
+      "label": "partial",
+      "reason": "Mainly: Grocery and retail services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.709
+    },
+    {
+      "id": "pez.com",
+      "name": "PEZ Candy",
+      "label": "partial",
+      "reason": "Mainly: Candy manufacturing and distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.706
+    },
+    {
+      "id": "cgi.com",
+      "name": "CGI",
+      "label": "partial",
+      "reason": "Mainly: IT consulting and software development services (secondary, from business_model)",
+      "field": "business_model",
+      "missing": [],
+      "similarity": 0.7
+    },
+    {
+      "id": "dell.com",
+      "name": "Dell Technologies",
+      "label": "partial",
+      "reason": "Mainly: Technology product manufacturing and distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.699
+    },
+    {
+      "id": "fujitsu.com",
+      "name": "Fujitsu",
+      "label": "partial",
+      "reason": "Mainly: Provides IT services and digital transformation solutions to enterprises (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.698
+    },
+    {
+      "id": "oscars.ro",
+      "name": "OSCAR",
+      "label": "partial",
+      "reason": "Mainly: Distributes and sells fuel products to businesses (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.69
+    },
+    {
+      "id": "kermene.fr",
+      "name": "Kermené",
+      "label": "partial",
+      "reason": "Mainly: Meat product manufacturing and distribution (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.689
+    },
+    {
+      "id": "epam.com",
+      "name": "EPAM",
+      "label": "partial",
+      "reason": "Mainly: Provides software engineering and digital product design services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.689
+    },
+    {
+      "id": "kohler.co.nz",
+      "name": "Kohler",
+      "label": "partial",
+      "reason": "Mainly: Manufacturer and retailer of bathroom fixtures and plumbing products (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.688
+    },
+    {
+      "id": "novartis.com",
+      "name": "Novartis",
+      "label": "partial",
+      "reason": "Mainly: Develops and distributes pharmaceuticals and related healthcare products (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.686
+    },
+    {
+      "id": "roca.es",
+      "name": "Roca",
+      "label": "partial",
+      "reason": "Mainly: Manufacturing and selling bathroom products and related services (secondary, from business_model)",
+      "field": "business_model",
+      "missing": [],
+      "similarity": 0.683
+    }
+  ]
+}

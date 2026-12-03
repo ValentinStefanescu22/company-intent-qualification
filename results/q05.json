@@ -1,0 +1,211 @@
+{
+  "query": "Construction companies in the United States with revenue over $50 million",
+  "spec": {
+    "numeric": [
+      {
+        "field": "revenue",
+        "op": ">",
+        "value": 50000000.0,
+        "quote": "revenue over $50 million"
+      }
+    ],
+    "is_public": null,
+    "role": "A company that provides construction services for building and infrastructure projects.",
+    "unverifiable": [],
+    "countries": [
+      "us"
+    ],
+    "unchecked_regions": []
+  },
+  "stats": {
+    "companies": 457,
+    "passed_gate": 55,
+    "judged": 50,
+    "rechecked": 0,
+    "llm_requests": {
+      "fast": 51
+    }
+  },
+  "results": [
+    {
+      "id": "focuscivil.com",
+      "name": "Focus Civil Construction Group",
+      "label": "match",
+      "reason": "Mainly: Construction management and design-build services for commercial, industrial, and residential projects (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.801
+    },
+    {
+      "id": "fluor.com",
+      "name": "Fluor",
+      "label": "match",
+      "reason": "Mainly: Construction and engineering services for infrastructure and industrial projects (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.799
+    },
+    {
+      "id": "tsg28.com",
+      "name": "Trusted Solutions Group",
+      "label": "match",
+      "reason": "Mainly: Construction labor staffing and general contracting services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.785
+    },
+    {
+      "id": "skanska.com",
+      "name": "Skanska",
+      "label": "match",
+      "reason": "Mainly: Construction and development services for residential, commercial, and infrastructure projects (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.784
+    },
+    {
+      "id": "lemartec.com",
+      "name": "Lemartec",
+      "label": "match",
+      "reason": "Mainly: Construction management and general contracting for industrial, aviation, power, and commercial projects (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.784
+    },
+    {
+      "id": "halmarinternational.com",
+      "name": "Halmar International",
+      "label": "match",
+      "reason": "Mainly: Heavy civil infrastructure construction (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.782
+    },
+    {
+      "id": "dpr.com",
+      "name": "DPR Construction",
+      "label": "match",
+      "reason": "Mainly: Construction and project delivery for complex, technically advanced facilities (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.775
+    },
+    {
+      "id": "quantaservices.com",
+      "name": "Quanta Services",
+      "label": "match",
+      "reason": "Mainly: Infrastructure construction and engineering services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.77
+    },
+    {
+      "id": "brandsafway.com",
+      "name": "BrandSafway",
+      "label": "match",
+      "reason": "Mainly: Provides construction and infrastructure services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.76
+    },
+    {
+      "id": "kiewit.com",
+      "name": "Kiewit",
+      "label": "match",
+      "reason": "Mainly: Construction and engineering services for infrastructure and industrial projects (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.76
+    },
+    {
+      "id": "bnbuilders.com",
+      "name": "BNBuilders",
+      "label": "match",
+      "reason": "Mainly: Commercial building construction (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.756
+    },
+    {
+      "id": "jmwaller.com",
+      "name": "Versar",
+      "label": "match",
+      "reason": "Mainly: Infrastructure and ecological project management (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.756
+    },
+    {
+      "id": "tutorperini.com",
+      "name": "Tutor Perini",
+      "label": "match",
+      "reason": "Mainly: Construction services for building and infrastructure projects (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.756
+    },
+    {
+      "id": "emcorgroup.com",
+      "name": "EMCOR Group",
+      "label": "match",
+      "reason": "Mainly: Construction and facilities management services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.751
+    },
+    {
+      "id": "geo-marine.com",
+      "name": "Versar",
+      "label": "match",
+      "reason": "Mainly: Engineering and Construction Services (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.747
+    },
+    {
+      "id": "claytonhomes.com",
+      "name": "Clayton Homes",
+      "label": "match",
+      "reason": "Mainly: Construction and home building (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.747
+    },
+    {
+      "id": "colaska.com",
+      "name": "Colaska",
+      "label": "match",
+      "reason": "Mainly: Construction and maintenance of transportation and urban infrastructure (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.746
+    },
+    {
+      "id": "bechtel.com",
+      "name": "Bechtel",
+      "label": "match",
+      "reason": "Mainly: Engineering, procurement, and construction services for infrastructure and industrial projects (core, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.73
+    },
+    {
+      "id": "brockgroup.com",
+      "name": "Brock Group",
+      "label": "partial",
+      "reason": "Mainly: Specialty construction and industrial services (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.775
+    },
+    {
+      "id": "pultegroup.com",
+      "name": "PulteGroup",
+      "label": "partial",
+      "reason": "Mainly: Homebuilding and residential construction (secondary, from core_offerings)",
+      "field": "core_offerings",
+      "missing": [],
+      "similarity": 0.715
+    }
+  ]
+}
